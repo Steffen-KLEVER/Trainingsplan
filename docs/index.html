@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Trainingsbuch</title>
 <meta name="theme-color" content="#6C3BFF">
+<script>try{var t=localStorage.getItem('tb-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <meta name="description" content="Trainingspläne für Klettern und Bouldern, Logbuch, Auswertung und Trainermodus.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.png">
@@ -3210,8 +3211,12 @@ function tbDrawCmp() {
 function tbViewProfileTab(a) {
   let h = viewProfile(a);
   h += '<h2 class="sec">Teilen</h2><div class="panel"><p class="lead" style="margin-top:0">Die Datei enthält Profil, Plan, Logbuch, Testwerte und Zielwerte dieser Person. Beim Einlesen werden beide Stände zusammengeführt – Einträge der Gegenseite kommen dazu, nichts wird überschrieben.</p><div class="rowbtn" style="margin:0"><button class="btn" data-a="share" data-k="' + (S.mode === 'trainer' ? 'plan' : 'feedback') + '">' + (S.mode === 'trainer' ? 'An Athlet:in senden' : 'An Trainer:in senden') + '</button><label class="btn ghost" style="cursor:pointer">Datei einlesen<input type="file" accept=".json,application/json" data-a="import" class="sr"></label><button class="btn ghost" data-a="rpdf" data-k="both">Als PDF: Profil &amp; Auswertung</button></div></div>' + psShareBox(a);
+  h += tbThemeBox();
   return h;
 }
+function tbThemeGet() { try { const t = localStorage.getItem('tb-theme'); return t === 'light' || t === 'dark' ? t : 'auto'; } catch (e) { return 'auto'; } }
+function tbThemeSet(v) { const r = document.documentElement; if (v === 'light' || v === 'dark') r.setAttribute('data-theme', v); else { r.removeAttribute('data-theme'); v = 'auto'; } try { v === 'auto' ? localStorage.removeItem('tb-theme') : localStorage.setItem('tb-theme', v); } catch (e) { } }
+function tbThemeBox() { const c = tbThemeGet(); return '<h2 class="sec">Darstellung</h2><div class="panel"><div class="modesw" role="group" aria-label="Farbmodus" style="margin:0"><span>Farbmodus</span>' + [['auto', 'Automatisch'], ['light', '☀️ Hell'], ['dark', '🌙 Dunkel']].map(([k, l]) => '<button data-a="theme" data-v="' + k + '" aria-pressed="' + (c === k) + '">' + l + '</button>').join('') + '</div><p class="help" style="margin:8px 0 0">„Automatisch“ folgt der Einstellung deines Handys. Die Wahl gilt nur für dieses Gerät.</p></div>'; }
 
 /* ---------- Dialoge ---------- */
 function tbDlg(html) {
@@ -3418,6 +3423,7 @@ function tbCSV(a) {
 /* ---------- Ereignisse dieses Moduls ---------- */
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-a]'); if (!el) return; const A = el.dataset.a; const a = S.athletes[S.cur];
+  if (A === 'theme') { tbThemeSet(el.dataset.v); render(); return; }
   if (A === 'mode') { S.mode = el.dataset.v; try { localStorage.setItem('tb-mode', S.mode); } catch (x) { } S.view = 'home'; render(); }
   else if (A === 'open' && el.tagName === 'TR') { tbOpen(el.dataset.id); }
   else if (A === 'install') { if (S.installEvt) { S.installEvt.prompt(); S.installEvt = null; render(); } }
