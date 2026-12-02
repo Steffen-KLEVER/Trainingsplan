@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Trainingsbuch</title>
-<meta name="theme-color" content="#2F4858">
+<meta name="theme-color" content="#6C3BFF">
 <meta name="description" content="Trainingspläne für Klettern und Bouldern, Logbuch, Auswertung und Trainermodus.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.png">
@@ -14,31 +14,31 @@
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --blue:#2F4858; --blue-d:#22343F; --cyan:#4A9BC0; --yellow:#EBCB6B; --gold:#E3A33B; --red:#C8553D;
-  --ink:#1E2B38; --muted:#5B6873; --line:#D9E3EB; --paper:#FFFFFF; --bg:#F3F6F9; --soft:#EAF2F8;
-  --callout:#FCF3D4; --callout-ink:#8A6A12; --slate:#5B6873; --ok:#2E8B57; --okbg:#E6F4EC; --warnbg:#FDECEF;
-  --heading:#2F4858; --on-blue:#FFFFFF;
+  --blue:#6C3BFF; --blue-d:#5126E0; --cyan:#14B892; --yellow:#FFC94D; --gold:#FF7A1A; --red:#DB2E5B;
+  --ink:#1B1340; --muted:#5E5784; --line:#E2DCFA; --paper:#FFFFFF; --bg:#F4F1FF; --soft:#ECE6FF;
+  --callout:#FFEBDD; --callout-ink:#9A3F00; --slate:#5E5784; --ok:#2E8B57; --okbg:#E6F4EC; --warnbg:#FDECEF;
+  --heading:#6C3BFF; --on-blue:#FFFFFF;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ink:#E6EDF3; --muted:#9FB0BF; --line:#2B3F53; --paper:#16273A; --bg:#0E1B27; --soft:#1B3148;
-    --callout:#3A3214; --callout-ink:#E9CF7A; --slate:#8FA3B5; --ok:#5CC08A; --okbg:#173A2A; --warnbg:#3D1A24;
-    --heading:#9CC3D8; color-scheme: dark;
+    --ink:#EEEAFE; --muted:#ABA3D4; --line:#352C63; --paper:#1D1640; --bg:#110B29; --soft:#29205A;
+    --callout:#3D2410; --callout-ink:#FFB57A; --slate:#ABA3D4; --ok:#5CC08A; --okbg:#173A2A; --warnbg:#3D1A24;
+    --heading:#C9B8FF; color-scheme: dark;
   }
 }
 :root[data-theme="dark"]{
-  --ink:#E6EDF3; --muted:#9FB0BF; --line:#2B3F53; --paper:#16273A; --bg:#0E1B27; --soft:#1B3148;
-  --callout:#3A3214; --callout-ink:#E9CF7A; --slate:#8FA3B5; --ok:#5CC08A; --okbg:#173A2A; --warnbg:#3D1A24;
-  --heading:#9CC3D8; color-scheme: dark;
+  --ink:#EEEAFE; --muted:#ABA3D4; --line:#352C63; --paper:#1D1640; --bg:#110B29; --soft:#29205A;
+  --callout:#3D2410; --callout-ink:#FFB57A; --slate:#ABA3D4; --ok:#5CC08A; --okbg:#173A2A; --warnbg:#3D1A24;
+  --heading:#C9B8FF; color-scheme: dark;
 }
 :root{ box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
 *,*::before,*::after{ box-sizing:inherit; }
 html{ scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px); }
-body{ margin:0; background:var(--bg); color:var(--ink); font-family:"Source Sans 3","Source Sans Pro","Segoe UI",system-ui,-apple-system,sans-serif; font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:"Outfit","Segoe UI",system-ui,-apple-system,sans-serif; font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased; }
 body::before{ content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--paper); }
 button,input,select,textarea{ font:inherit; color:inherit; }
 :focus-visible{ outline:3px solid var(--cyan); outline-offset:2px; }
@@ -74,9 +74,9 @@ main{ max-width:1080px; margin:0 auto; padding:0 18px 80px; }
 .opener svg.shards{ position:absolute; top:0; right:0; width:min(520px,70%); height:auto; pointer-events:none; }
 .opener .num{ font-size:76px; font-weight:800; color:var(--yellow); line-height:1; margin-bottom:6px; position:relative; }
 .opener h1{ font-size:clamp(28px,4.4vw,42px); line-height:1.1; margin:0 0 10px; font-weight:800; position:relative; max-width:16em; }
-.opener p{ margin:0; max-width:44em; color:#E4ECF1; position:relative; }
+.opener p{ margin:0; max-width:44em; color:#ECE6FF; position:relative; }
 .opener .eyebrow{ font-size:12px; letter-spacing:.18em; color:var(--yellow); font-weight:700; margin-bottom:10px; position:relative; }
-.opener .meta{ display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:16px; font-size:14px; color:#E4ECF1; position:relative; }
+.opener .meta{ display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:16px; font-size:14px; color:#ECE6FF; position:relative; }
 .opener .meta b{ color:#fff; }
 .opener .wlogo{ position:absolute; right:26px; bottom:20px; width:120px; opacity:.95; }
 @media (max-width:640px){ .opener{ padding:34px 20px 24px; } .opener .wlogo{ display:none; } .opener .num{ font-size:60px; } }
@@ -171,7 +171,7 @@ table.t td{ border-bottom:1px solid var(--line); padding:8px 10px; vertical-alig
 .sess{ background:var(--paper); border:1px solid var(--line); border-left:6px solid var(--blue); border-radius:6px; padding:14px 16px; margin-bottom:10px; }
 .sess.c-red{ border-left-color:var(--red); } .sess.c-gold{ border-left-color:var(--gold); } .sess.c-cyan{ border-left-color:var(--cyan); }
 .sess.c-blue{ border-left-color:var(--blue); } .sess.c-slate{ border-left-color:var(--slate); } .sess.c-ink{ border-left-color:var(--ink); }
-.sess.c-fixed{ border-left-color:var(--muted); background-image:repeating-linear-gradient(135deg,transparent 0 10px,rgba(91,104,115,.06) 10px 20px); }
+.sess.c-fixed{ border-left-color:var(--muted); background-image:repeating-linear-gradient(135deg,transparent 0 10px,rgba(108,59,255,.05) 10px 20px); }
 .sess.dropped{ opacity:.55; }
 .sess.dropped .st{ text-decoration:line-through; }
 .sess.st-done{ box-shadow:inset 0 0 0 1px var(--ok); }
@@ -282,7 +282,7 @@ section.part{ display:block; border:1px solid var(--line); border-radius:6px; pa
 .tmr{ position:fixed; inset:0; z-index:100; background:rgba(8,20,32,.6); display:flex; align-items:center; justify-content:center; padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px)); }
 .tmr[hidden]{ display:none; }
 .tmr-in{ width:min(520px,100%); max-height:100%; overflow:auto; background:var(--blue); color:#fff; border-radius:14px; padding:18px 22px 22px; text-align:center; position:relative; transition:background-color .3s; }
-.tmr-in.k-rest{ background:#2A4A5C; } .tmr-in.k-prep{ background:#5A4D0A; } .tmr-in.k-work{ background:#C8553D; } .tmr-in.k-manual{ background:#2F4858; } .tmr-in.k-done{ background:#1F6E45; }
+.tmr-in.k-rest{ background:#3B2A7A; } .tmr-in.k-prep{ background:#7A3D00; } .tmr-in.k-work{ background:#DB2E5B; } .tmr-in.k-manual{ background:#6C3BFF; } .tmr-in.k-done{ background:#1F6E45; }
 @media (prefers-reduced-motion:reduce){ .tmr-in{ transition:none; } }
 .tmr-top{ display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
 .tmr-logo{ height:30px; }
@@ -297,7 +297,7 @@ section.part{ display:block; border:1px solid var(--line); border-radius:6px; pa
 .tmr-bar i{ display:block; height:100%; width:0; background:var(--yellow); }
 .tmr-hint{ font-size:14px; opacity:.9; margin:0 auto 12px; max-width:340px; }
 .tmr-next{ font-size:15px; opacity:.9; margin-bottom:14px; }
-.tmr-ctl .btn.big{ font-size:22px; padding:14px 40px; min-width:220px; justify-content:center; background:#fff; color:#1E2B38; border-color:#fff; border-radius:40px; }
+.tmr-ctl .btn.big{ font-size:22px; padding:14px 40px; min-width:220px; justify-content:center; background:#fff; color:#1B1340; border-color:#fff; border-radius:40px; }
 .tmr-ctl .btn.big:hover{ background:var(--yellow); border-color:var(--yellow); }
 .tmr-ctl2{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
 .tmr-ctl2 .btn.ghost{ color:#fff; border-color:rgba(255,255,255,.45); background:transparent; }
@@ -332,19 +332,19 @@ section.part{ display:block; border:1px solid var(--line); border-radius:6px; pa
 
 .drv{ display:inline-flex; align-items:center; gap:6px; }
 .drv .dot{ width:8px; height:8px; border-radius:50%; background:var(--muted); display:inline-block; }
-.drv.on .dot{ background:var(--ok); } .drv.busy .dot{ background:var(--cyan,#4A9BC0); } .drv.err .dot{ background:var(--red); }
+.drv.on .dot{ background:var(--ok); } .drv.busy .dot{ background:var(--cyan,#14B892); } .drv.err .dot{ background:var(--red); }
 .drv .lbl-s{ display:none; }
 @media (max-width:640px){ .drv .lbl{ display:none; } .drv .lbl-s{ display:inline; } }
 
 /* ===== Trainingsbuch: neutrale Gestaltung und neue Bereiche ===== */
-:root{ --blue:#2F4858; --blue-d:#22343F; --heading:#2F4858; --on-blue:#fff; }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --heading:#9CC3D8; } }
-:root[data-theme="dark"]{ --heading:#9CC3D8; }
+:root{ --blue:#6C3BFF; --blue-d:#5126E0; --heading:#6C3BFF; --on-blue:#fff; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --heading:#C9B8FF; } }
+:root[data-theme="dark"]{ --heading:#C9B8FF; }
 .top .mark{ width:34px; height:34px; border-radius:8px; display:block; }
 .top .ttl{ color:var(--ink); }
-.opener{ background:#2F4858; }
-.opener .eyebrow{ color:#EBCB6B; }
-.btn.red{ background:#C8553D; border-color:#C8553D; }
+.opener{ background:#6C3BFF; }
+.opener .eyebrow{ color:#FFC94D; }
+.btn.red{ background:#DB2E5B; border-color:#DB2E5B; }
 .rowbtn{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:0 0 18px; }
 .modesw{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0 0 16px; font-size:14px; color:var(--muted); }
 .modesw span{ margin-right:6px; }
@@ -359,9 +359,9 @@ table.team td small{ display:block; color:var(--muted); font-size:13px; }
 table.team tr.trow{ cursor:pointer; }
 table.team tr.trow:hover td{ background:var(--soft); }
 .ratio{ display:inline-block; padding:2px 8px; border-radius:10px; font-weight:700; font-size:14px; }
-.ratio.okc{ background:var(--okbg); color:var(--ok); } .ratio.warn{ background:var(--callout); color:var(--callout-ink); } .ratio.bad{ background:var(--warnbg); color:#C8553D; } .ratio.low{ background:var(--soft); color:var(--muted); }
+.ratio.okc{ background:var(--okbg); color:var(--ok); } .ratio.warn{ background:var(--callout); color:var(--callout-ink); } .ratio.bad{ background:var(--warnbg); color:#DB2E5B; } .ratio.low{ background:var(--soft); color:var(--muted); }
 .flag{ display:inline-block; font-size:12.5px; font-weight:600; padding:2px 8px; border-radius:10px; margin:2px 2px 2px 0; background:var(--soft); color:var(--heading); white-space:nowrap; }
-.flag.r{ background:var(--warnbg); color:#C8553D; } .flag.y{ background:var(--callout); color:var(--callout-ink); } .flag.g{ background:var(--soft); color:var(--muted); } .flag.ok{ background:var(--okbg); color:var(--ok); }
+.flag.r{ background:var(--warnbg); color:#DB2E5B; } .flag.y{ background:var(--callout); color:var(--callout-ink); } .flag.g{ background:var(--soft); color:var(--muted); } .flag.ok{ background:var(--okbg); color:var(--ok); }
 
 /* Athletenansicht + Navigation */
 .ahead{ display:flex; justify-content:space-between; align-items:flex-end; gap:12px; padding:22px 0 4px; }
@@ -370,7 +370,7 @@ table.team tr.trow:hover td{ background:var(--soft); }
 .anav{ display:flex; gap:4px; border-bottom:2px solid var(--line); margin:14px 0 0; }
 .anav button{ flex:1; border:0; background:none; padding:10px 8px; font-weight:600; color:var(--muted); cursor:pointer; border-bottom:3px solid transparent; margin-bottom:-2px; display:flex; align-items:center; justify-content:center; gap:8px; min-height:46px; }
 .anav button svg{ width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
-.anav button[aria-current="page"]{ color:var(--heading); border-bottom-color:#C8553D; }
+.anav button[aria-current="page"]{ color:var(--heading); border-bottom-color:#DB2E5B; }
 @media (max-width:700px){
   body.has-nav main{ padding-bottom:96px; }
   body.has-nav .foot{ display:none; }
@@ -405,8 +405,8 @@ table.team tr.trow:hover td{ background:var(--soft); }
 .cell.out{ visibility:hidden; }
 .cell.today{ outline:2px solid var(--ink); outline-offset:-1px; }
 .st-ruhe{ background:repeating-linear-gradient(135deg,var(--muted) 0 1.5px,transparent 1.5px 5px)!important; opacity:.6; }
-.st-krank{ background:repeating-linear-gradient(135deg,#E3A33B 0 2px,transparent 2px 5px)!important; }
-.st-verl{ background:repeating-linear-gradient(135deg,#C8553D 0 2px,transparent 2px 5px)!important; }
+.st-krank{ background:repeating-linear-gradient(135deg,#FF7A1A 0 2px,transparent 2px 5px)!important; }
+.st-verl{ background:repeating-linear-gradient(135deg,#DB2E5B 0 2px,transparent 2px 5px)!important; }
 
 /* Kennzahlen, Ziele, Diagramme */
 .kgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(8.6em,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:8px 0 10px; }
@@ -420,7 +420,7 @@ table.team tr.trow:hover td{ background:var(--soft); }
 .goal .gv small{ font-weight:400; font-size:14px; color:var(--muted); }
 .goal .gs{ grid-column:2/4; font-size:14px; color:var(--muted); }
 .track{ position:relative; height:14px; background:var(--soft); border-radius:7px; }
-.track i{ position:absolute; inset:0 auto 0 0; border-radius:7px; background:#C8553D; }
+.track i{ position:absolute; inset:0 auto 0 0; border-radius:7px; background:#DB2E5B; }
 .track i.ok{ background:var(--ok); }
 .track b{ position:absolute; top:-5px; bottom:-5px; width:2px; background:var(--ink); }
 @media (max-width:600px){ .goal{ grid-template-columns:minmax(0,1fr) auto; } .goal .track{ grid-column:1/-1; grid-row:2; } .goal .gs{ grid-column:1/-1; } }
@@ -433,7 +433,7 @@ table.team tr.trow:hover td{ background:var(--soft); }
 .wchart{ display:flex; gap:2px; height:200px; align-items:flex-end; border-bottom:2px solid var(--ink); margin-top:28px; position:relative; }
 .wchart .wc{ flex:1; height:100%; position:relative; }
 .wchart .wc i{ position:absolute; left:0; right:0; bottom:0; background:var(--ok); border-radius:2px 2px 0 0; }
-.wchart .wc i.hi{ background:#C8553D; }
+.wchart .wc i.hi{ background:#DB2E5B; }
 .wchart .wc b{ position:absolute; left:-1px; right:-1px; height:2px; background:var(--ink); }
 .gline{ position:absolute; left:0; right:0; border-top:2px dashed var(--ink); pointer-events:none; }
 .gline span{ position:absolute; right:0; top:-20px; font-size:12.5px; background:var(--paper); padding:0 4px; }
@@ -452,16 +452,16 @@ table.t.slim td{ padding:6px 8px; font-size:14.5px; }
 table.t tr.grp td{ font-weight:700; background:var(--soft); }
 td.n,th.n{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
 td.best{ font-weight:800; }
-th.sel{ background:#22343F !important; } td.sel{ background:var(--soft); }
+th.sel{ background:#5126E0 !important; } td.sel{ background:var(--soft); }
 .fak{ display:grid; grid-template-columns:minmax(8em,auto) 2em minmax(0,1fr) 3em; gap:6px 10px; align-items:center; font-size:14.5px; }
 .fak .fr{ display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:var(--soft); font-weight:700; font-size:13px; }
-.fak .fr.w{ background:#C8553D; color:#fff; } .fak .fr.s{ background:#E3A33B; color:#2b2100; }
+.fak .fr.w{ background:#DB2E5B; color:#fff; } .fak .fr.s{ background:#FF7A1A; color:#2b2100; }
 .fak div{ height:12px; } .fak i{ display:block; height:100%; background:var(--blue); border-radius:2px; min-width:2px; }
 .fak em{ font-style:normal; color:var(--muted); text-align:right; }
 .pyr{ display:grid; grid-template-columns:4.2em minmax(0,1fr) 3em; gap:4px 10px; align-items:center; font-size:15px; }
 .pyr .g{ font-weight:800; text-align:right; }
 .pyr .t{ display:flex; justify-content:center; }
-.pyr .t i{ display:block; height:18px; background:#C8553D; border-radius:2px; }
+.pyr .t i{ display:block; height:18px; background:#DB2E5B; border-radius:2px; }
 .pyr .t i.top{ background:var(--ink); }
 .pyr .c{ color:var(--muted); font-variant-numeric:tabular-nums; }
 .facts{ display:grid; grid-template-columns:repeat(auto-fit,minmax(6.5em,1fr)); gap:10px; margin-top:14px; }
@@ -470,7 +470,7 @@ th.sel{ background:#22343F !important; } td.sel{ background:var(--soft); }
 .tests{ display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
 .test{ background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:12px 14px; display:grid; gap:6px; }
 .test b{ display:block; } .test span{ font-size:14px; color:var(--muted); }
-.test em{ font-style:normal; font-weight:700; } .test em.up{ color:var(--ok); } .test em.down{ color:#C8553D; }
+.test em{ font-style:normal; font-weight:700; } .test em.up{ color:var(--ok); } .test em.down{ color:#DB2E5B; }
 .test svg{ width:100%; height:44px; }
 .test .linkbtn{ justify-self:start; font-size:14px; }
 .fig{ position:relative; height:300px; }
@@ -482,29 +482,118 @@ th.sel{ background:#22343F !important; } td.sel{ background:var(--soft); }
 .planover{ margin-top:10px; }
 
 /* Dialoge, Formular */
-.modal-in.wide{ width:min(680px,100%); border-top:6px solid #2F4858; }
+.modal-in.wide{ width:min(680px,100%); border-top:6px solid #6C3BFF; }
 .grs{ display:grid; grid-template-columns:repeat(auto-fill,minmax(4.8em,1fr)); gap:6px; margin-top:8px; }
 .gr{ border:1.5px solid var(--line); border-radius:8px; display:grid; grid-template-columns:1fr auto; align-items:center; background:var(--paper); overflow:hidden; }
 .gr button{ border:0; background:transparent; color:var(--ink); cursor:pointer; min-height:44px; font:inherit; }
 .gr .p{ text-align:left; padding:4px 8px; font-weight:800; font-size:15px; line-height:1.1; }
 .gr .p small{ display:block; font-weight:600; font-size:12px; color:var(--muted); }
 .gr .mi{ width:30px; font-size:20px; }
-.gr.on{ background:#C8553D; border-color:#C8553D; } .gr.on .p,.gr.on .p small,.gr.on .mi{ color:#fff; }
+.gr.on{ background:#DB2E5B; border-color:#DB2E5B; } .gr.on .p,.gr.on .p small,.gr.on .mi{ color:#fff; }
 .altopt.on{ background:var(--ink); border-color:var(--ink); color:var(--paper); }
-.btn.del{ color:#C8553D; border-color:#C8553D; }
+.btn.del{ color:#DB2E5B; border-color:#DB2E5B; }
 .scroll{ overflow-x:auto; } main, main > *, .panel, .two > *{ min-width:0; }
+
+/* Konkrete Grade & eigene Einheiten */
+.grch{display:inline-block;font-size:12.5px;font-weight:600;line-height:1.3;padding:2px 8px;border-radius:999px;background:#FFEBDD;color:#9A3F00;border:1px solid #FFB680;white-space:nowrap}
+.ownsel{list-style:none;margin:0;padding:0;counter-reset:o}
+.ownsel>li{counter-increment:o;border:1px solid var(--line,#E2DCFA);border-radius:12px;padding:10px 12px;margin:0 0 8px;display:grid;gap:6px}
+.ownsel>li input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line,#E2DCFA);border-radius:8px;width:100%}
+.ownrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.ownsel .ownrow>b::before{content:counter(o) ". ";color:var(--muted,#5E5784);font-weight:600}
+.ownbtns{margin-left:auto;display:flex;gap:4px}
+.icob{min-width:40px;min-height:40px;border-radius:8px;border:1px solid var(--line,#E2DCFA);background:transparent;font:inherit;cursor:pointer;color:inherit}
+.icob:disabled{opacity:.35;cursor:default}.icob.del{color:#DB2E5B}
+.owns{font:inherit;font-size:16px;width:100%;padding:10px 12px;border:1px solid var(--line,#E2DCFA);border-radius:10px;margin-bottom:8px}
+.owncat details{border:1px solid var(--line,#E2DCFA);border-radius:12px;margin:0 0 8px;overflow:hidden}
+.owncat summary{padding:12px 14px;font-weight:700;cursor:pointer;min-height:44px}
+.owncat summary .k{font-weight:500;color:var(--muted,#5E5784);margin-left:6px}
+.owncat ul{list-style:none;margin:0;padding:0 14px 6px}
+.owncat li{padding:10px 0;border-top:1px solid var(--line,#E2DCFA)}
+.owncat li .ownrow .btn{margin-left:auto}
+.owncat .dose{display:block;font-size:14px;color:#6C3BFF;margin-top:4px}
+.owncat .exd{margin:4px 0 0;font-size:14px;color:var(--muted,#5E5784)}
+.sub .k{font-size:14px;font-weight:500;color:var(--muted,#5E5784);margin-left:6px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .grch{background:#3A2F14;color:#FFB57A;border-color:#8A4A1A}}
+:root[data-theme="dark"] .grch{background:#3A2F14;color:#FFB57A;border-color:#8A4A1A}
+/* Trainingsmodus, Boulder zählen, Hinweise */
+.psl{position:fixed;inset:0;z-index:80;background:var(--bg);color:var(--ink);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.psl[hidden]{display:none}
+.tm-in{max-width:640px;margin:0 auto;min-height:100%;box-sizing:border-box;padding:calc(12px + env(safe-area-inset-top,0px)) 18px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+.tm-top{display:flex;align-items:center;gap:12px}
+.tm-x{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer;flex:none}
+.tm-ttl{flex:1;min-width:0;display:flex;flex-direction:column}.tm-ttl b{font-size:18px;color:var(--heading);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tm-ttl span{font-size:14px;color:var(--muted)}
+.tm-snd{min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:14px;font-weight:600;padding:0 14px;cursor:pointer;flex:none}
+.tm-snd.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.tm-bar{display:flex;gap:4px}.tm-bar i{flex:1;height:6px;border-radius:3px;background:var(--line)}.tm-bar i.ok{background:var(--ok)}.tm-bar i.cur{background:var(--yellow)}
+.tm-main{flex:1;display:flex;flex-direction:column;gap:10px;padding:8px 0}
+.tm-part{margin:0;font-size:15px;font-weight:600;color:var(--muted)}
+.tm-name{margin:0;font-size:clamp(30px,8vw,44px);line-height:1.08;color:var(--heading)}
+.tm-dose{margin:0;font-size:clamp(22px,6vw,30px);font-weight:700;color:var(--ink)}
+.tm-gr{font-size:16px;padding:4px 12px}
+.tm-desc{margin:0;font-size:18px;line-height:1.5;color:var(--ink)}
+.tm-sub{margin:0;padding-left:22px;font-size:17px;line-height:1.6}
+.tm-act{display:flex;flex-direction:column;gap:10px}
+.tm-row{display:flex;gap:10px}.tm-row .btn{flex:1}
+.tm-big{min-height:64px;font-size:20px!important;border-radius:16px!important}
+.tm-row .btn:first-child:not(.tm-big):not(:only-child){flex:0 0 32%}
+.tm-next{margin:2px 0 0;font-size:15px;color:var(--muted);text-align:center}
+.tm-rpe button{width:52px;height:52px;font-size:18px}.tm-amp button{min-height:48px;font-size:16px;padding:6px 16px}
+.tm-end .tm-name{color:var(--ok)}
+.tmgo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0 4px}.tmgo span{font-size:14px;color:var(--muted)}
+.qb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.qb-b{min-height:78px;border-radius:16px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.qb-b .g{font-size:22px;font-weight:700}.qb-b .c{font-size:15px;color:var(--muted);font-weight:600}
+.qb-b.has{border-color:var(--blue);background:var(--soft)}.qb-b.has .c{color:var(--blue)}
+.qb-b.mx{box-shadow:inset 0 0 0 3px var(--yellow)}
+.qb-b:active{transform:scale(.97)}
+.psbanner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;background:var(--callout);color:var(--callout-ink);border-radius:14px;padding:14px 16px;margin:12px 0 4px}
+.psbanner>div:first-child{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 260px}.psbanner b{font-size:16px}.psbanner span{font-size:14px}
+.psbanner.live{background:var(--soft);color:var(--ink)}
+.psok{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45;margin-top:10px;color:var(--muted)}.psok input{width:22px;height:22px;flex:none;margin-top:1px}
+/* ===== Look „Griffbunt“: runder, kräftiger, verspielter ===== */
+:root{ --pink:#FF4F8B; --mint:#14B892; --orange:#FF7A1A; }
+body{ letter-spacing:.003em; }
+h1,h2,h3,.sub,h2.sec,.ttl{ letter-spacing:-.02em; }
+h2.sec{ font-weight:800; }
+.btn{ border-radius:14px; font-weight:700; padding:10px 18px; min-height:44px; }
+.btn.sm{ border-radius:12px; min-height:36px; }
+.btn.ghost{ background:var(--paper); }
+.panel,.stat,.blockstrip,.sess,.tw,.modal-in{ border-radius:20px; }
+.sess{ border-left-width:1px; position:relative; padding:16px 18px 16px 22px; box-shadow:0 1px 0 rgba(27,19,64,.04),0 8px 24px -16px rgba(27,19,64,.25); }
+.sess::before{ content:""; position:absolute; left:0; top:14px; bottom:14px; width:6px; border-radius:0 6px 6px 0; background:var(--blue); }
+.sess.c-red::before{ background:var(--red); } .sess.c-gold::before{ background:var(--gold); } .sess.c-cyan::before{ background:var(--cyan); } .sess.c-slate::before,.sess.c-fixed::before{ background:var(--muted); } .sess.c-ink::before{ background:var(--ink); }
+.sess .st{ font-weight:800; font-size:19px; }
+.blockstrip{ border-left-width:1px; }
+.stat b{ font-weight:800; letter-spacing:-.02em; }
+.opener{ border-radius:0 0 28px 28px; }
+.anav button[aria-current="page"]{ color:var(--blue); }
+@media (max-width:760px){ .anav{ box-shadow:0 -8px 24px -18px rgba(27,19,64,.35); } .anav button[aria-current="page"]{ background:var(--soft); border-radius:14px; } }
+.tmgo .btn{ min-height:52px; font-size:17px; border-radius:16px; padding:0 22px; }
+.grch{ border-radius:999px; }
+/* Begrüßung & Wochenstreifen unter „Heute“ */
+.hello-d{ margin:22px 0 2px; font-size:15px; font-weight:600; color:var(--muted); }
+.hello{ margin:0 0 14px; font-size:clamp(28px,7vw,38px); line-height:1.08; font-weight:800; letter-spacing:-.03em; color:var(--ink); }
+.wstrip{ display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px; margin:0 0 16px; }
+.wstrip .d{ display:flex; flex-direction:column; align-items:center; gap:4px; padding:9px 0 8px; border-radius:14px; background:var(--paper); border:1px solid var(--line); color:var(--ink); }
+.wstrip .d small{ font-size:12px; font-weight:600; color:var(--muted); }
+.wstrip .d b{ font-size:16px; font-weight:800; }
+.wstrip .d i{ width:6px; height:6px; border-radius:3px; background:transparent; }
+.wstrip .d.done i{ background:var(--mint); } .wstrip .d.plan i{ background:var(--orange); } .wstrip .d.rest i{ background:var(--line); }
+.wstrip .d.today{ background:var(--blue); border-color:var(--blue); color:#fff; }
+.wstrip .d.today small{ color:rgba(255,255,255,.8); } .wstrip .d.today i{ background:#fff; }
 
 </style>
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body>
-<header class="top"><div class="top-in"><img class="mark" src="data:image/png;base64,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" alt=""><div class="ttl">Trainingsbuch<small>Klettern &amp; Bouldern · planen, trainieren, auswerten</small></div><div class="sp"></div><div id="topright" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"></div></div></header>
-<main id="main"><p style="padding:40px 0;color:#5B6873">Trainingsbuch wird geladen …</p></main>
-<p class="foot">Trainingsbuch · Version 2026.12.01-1431 · Training erfolgt in eigener Verantwortung. Bei Schmerzen zuerst ärztlich bzw. physiotherapeutisch abklären lassen.</p>
+<header class="top"><div class="top-in"><img class="mark" src="data:image/png;base64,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" alt=""><div class="ttl">Trainingsbuch<small>Klettern &amp; Bouldern · planen, trainieren, auswerten</small></div><div class="sp"></div><div id="topright" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end"></div></div></header>
+<main id="main"><p style="padding:40px 0;color:#5E5784">Trainingsbuch wird geladen …</p></main>
+<p class="foot">Trainingsbuch · Version 2026.12.02-0800 · Training erfolgt in eigener Verantwortung. Bei Schmerzen zuerst ärztlich bzw. physiotherapeutisch abklären lassen.</p>
 <script>
 const TB_PWA = true;
-const LOGO_C = 'data:image/png;base64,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';
-const LOGO_W = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAJHUlEQVR4Xu2dbYhdRxnHn5lz7r1NunlZ8yJYP/lS4xrFEpq1GrKKiIriC3JLfSEWa6la/SQoVmGziKJFRYvWWqlYv1i86AcRFWybbG0VqxAJMdQg+kGqpDHZZLOJufeeM3/5n53ZTI97s5t7Z7Pn7s4PLpt77zmzc/7PzDPPPDM7EYlEIpFIJBKJRCKRSCQSuWaoa/abKgpEVKvZ1K56zVbLKOHHkRWDoqPZTPhzsV+y1PchWXc9AJOi1ZQYJ+Iz75/Yfjo3YxtFJRcF+bZEH9/14+n/uO/L14dmXRngJ81mcmurlU9OTKTv2okDotQduZixmtZbE6UkB6RrzNlE9HEBHvr5c+pHU9PTmbsvtPhk3RiALke1WvlT79t/08ZUffe6VI93DKSdGzEGBgJRokRrpRuJlrpWcikzf7iY4eNv+OkTR9z9oY2wMPisZTA5qSn+4ffecvOGVD2WJmr8bLubXexmJgeovFZKaf7ke37O73kdr+d9vJ/lhNZpzfeAQvypKfP72/a9poHksIiMtvM8U0qlS4kJIGskCa+baav8jbc88uRRV95S9y6X4BatGEUDO9Ycq0uuHq4lerRtlid+4Z+VSnk97+P9RTnzBGu4a9oAaDaL1n9etn1ga7322rlOJ1OydMv34fW8j/ezHJbHckM1tGAFVZKxMRyamEgFuLtjDJRSfbVc3sf7WU5R3thYsIlaXxUaBjiZ4oz2iea+HQ2ovymtNnOAVX24D4ggUUrBYLat8LL9rSdPufIH1WLN9gCXXkiUemUj1SO5MUwx9NXgeB/vZzksj6L76YtBWLMGcKQqqWmGmAEoylGoBShqgSAVqyI7xsYUgEQS1c0DJdcMYASqG/J5++qSVYfCK6WKWesvXi2j22/c948k0VuyOAasLNTXiX/o0KEUwGffcRQPmG7nL400EV7QTw2UwDQSzeZ/In8umSkmY4F61ZKzwWEBQKqUykSYU8ObReRLIjLO+r/4g3cdfvaH92V6y6hGfvXpHACoa60uKvWdN01PZ9i5Mwmly9C7IAAcxxjjU6edIvIFEflUIZAxNEgiWk796aPv6SbnztzQVprR0LLHPgiykVotnetmf94kp8dfNdbM1NQUe1JfvanMsitSNTx3Y6z4HxGRI1Z85mqMaM0eDhG9c9fn7v3nhbnz/9pYr2ljsKxuUOSCdJJ2czMjCT68u3W8Y3UIIj4ZSgNYP89WT3czDuBREXlIRF5EF2Sfa/7ZtC4SZyMv3fW6l3zynq9cmp3999YNjYTiAkxDP19Mvi8+B7KRelok4mY7nbeuRCKODJULsu6GqQEK5NzNx0SEsfm8u7n8TBSeLZWfnTOdS9/S9eu+/Pg7b9q1ffPo9+paKrEeMBQGmI8ei5x94ToA3CYiX7ctnvBzNzBSdL53AcYjIjKplDphjYO4InYV+DE9gN0icq+IvN0WUW71viEoOIWnARaipKqtCVcWuhvncgBsAfBFAG06aAD0/XRDDr7ni/AaXrvFCk9//7yxbqldD0t9H5JKuCDnYjz/XQywnruZEpEb7YNfyd38SkQ+o5Q65sR35fRi3e8LKrdOB90NgF96rbxbavWMYhx/teNCAd2WNWrlWdUeQJFsDM8o5m0iskdETovINhG5x0Y3bv3VuRF/kGVi7Ksi8jWl1Dk/Sqq88quN59/3AjjmtWYfv5UXsbn35aOcA3g9Jlh6YM1jZ7HMHWwDcNKKShfjXvOTpMv4wj8LFLNe526YdFvVnjx0FHn6eV/NaIV0evQA4sSnce6zEzBnxKGcya86nvv5rZv29zCA6wVld7NmsrirgmeAx238vpgBXGzPwXjooptK47mgO7zJk+/z+W++zttJGMeL2OpDYQdhznTrAH63RATEhZUFo0UC4SIXGwn9AMBsKfJxvYCphVc4owX69RHbqhfCRwB7bBjq53nc2PBw7AUrhG3ZxaZXAN+27sgflPlvvibcKtgKVWX94jKfAEYBnLauyA3KzhiHYi9YQbzI6PM9egFpWiO4beKRUJQio2dsL3A5fjcunPAG7+iKQuP1ggOL9ALnkh6z+356prIjA2Bz+cznT1/BCOR2645iaBoSrxcw6mGSzrkhh1uYOcvEnMushqzDtaSKrYdC07+ftEKUxWVKgsuSXPP9EBd0vB0RQ0cVDeDWcd9dWhErw1Uv7g2KhAKY/+MHAHdaf1N2P74bIgfi3CAQnu/3xS9nSDkpc1tTGJI2hn0MWHX89AKAu7zIpyy+D5clb45R0ICUxH+gh/jODXHXA+cAUwB2WPGHNvpZdWz+x60NP7hIzO+vB58BsNevdK/9RJFl4IsHLIhfXph3STiK79wNd0AMzaarSuKtB28C8JBt+Zxc+TjxmRldEL+SDzRMeJEO085P9xDfGYPfvzyGmYHoIX7Z7bj3FH80ih8IT/wXLLPlR/FD4baT0JcDxeTJj27KM9tfey2/immS4cBLKRcDpxWf0cyVxH/QPV0MMQegvFGW8TvQU3zn8wvxreFiy+8Xb7nwLQB+xj8fBYoZLPETa/5Wc1/8OLPtFzezBRZSCj7lvI4zxkHb8rkjIorfL16Uc7sX27v9PItlNMmdntuJ4g+Cbf1ME/zxCrud3VZDX/yghx+tS0p7PJ2/91u9g26Hg65r+VF876/JBwKY1DIzk8nolv+KqM3G8JyMy8GMMSbXWvPAnt8olXwfONFotW7NivuGlYMiPMKyUtUH8M0rJNfYA7jOG/EYaPBzf2Z66um7v7Hpeh6MWt+cbrhhDw/YVMWpkZcBTJ7N/f0p/hxmC/CQ9es31pILFzpHduy9/9NOg36facAU70GKzHPAXt/Y1Bhvn7kg7bNHWZf/M6xSKhkZGdm/jCObK01uIBs2NWTuQnfjfEXnNei30gMawKLk/KW5dtbuwkiyYdHBlTWcu9jNeUz8kJNrLQmfOcRzBDGAEqnX0iTVKpOEx9n15OrOba4iuUFaS6l/N8gO7SAGgJFzWWZmDHgYWJhDUqsKBCbLDI9QPBeijgMNwo6Txz4x0jCoIa9jdq4TpMyqsnmkDpV0VFur7gt33z9X1XpGlkmQ1lr8JyDrEKWGP6KIRCKRSCQSiUQikUgkEolcO/4Huc09iEHkGpsAAAAASUVORK5CYII=';
+const LOGO_C = 'data:image/png;base64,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';
+const LOGO_W = 'data:image/png;base64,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';
 /* ================= Trainingsplan – Engine (rein funktional) ================= */
 const DAY_MS = 86400000;
 const WD = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
@@ -1556,8 +1645,8 @@ const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(
 const $ = sel => document.querySelector(sel);
 const LS_KEY = 'klever-trainingsplan-v1';
 const LS_DEL_KEY = 'klever-trainingsplan-deleted';
-const COLOR = { red: '#C8553D', gold: '#E3A33B', cyan: '#4A9BC0', blue: '#2F4858', slate: '#5B6873', ink: '#1E2B38', fixed: '#8A99A6' };
-const BLOCK_COL = { basis: '#4A9BC0', kraft: '#C8553D', power: '#E3A33B', pe: '#2F4858', aerob: '#7FB2C9', leistung: '#8E3B2A', taper: '#E6C76A' };
+const COLOR = { red: '#DB2E5B', gold: '#FF7A1A', cyan: '#14B892', blue: '#6C3BFF', slate: '#5E5784', ink: '#1B1340', fixed: '#9A94B8' };
+const BLOCK_COL = { basis: '#14B892', kraft: '#DB2E5B', power: '#FF7A1A', pe: '#6C3BFF', aerob: '#7FD9C4', leistung: '#A0236B', taper: '#FFD866' };
 
 const EQUIP = [['halle_boulder', 'Boulderhalle'], ['halle_seil', 'Seilkletterhalle'], ['systemwand', 'Systemwand / Moonboard'], ['hangboard', 'Hangboard'], ['campus', 'Campusboard'], ['stange', 'Klimmzugstange (zu Hause)'], ['kettlebell', 'Kettlebell'], ['hantel', 'Kurzhantel / Gewichtsscheibe'], ['theraband', 'Theraband / Mini-Band'], ['medball', 'Medizinball'], ['fels', 'Fels gut erreichbar']];
 const COMPLAINTS = [['finger', 'Finger / Ringbänder'], ['schulter', 'Schulter'], ['ellbogen', 'Ellbogen'], ['handgelenk', 'Handgelenk'], ['knie', 'Knie'], ['ruecken', 'Rücken']];
@@ -1794,7 +1883,7 @@ function renderTop() {
 }
 
 function shardsSVG() {
-  return '<svg class="shards" viewBox="0 0 520 260" aria-hidden="true"><polygon points="120,0 520,0 520,40 300,150" fill="#4A9BC0"/><polygon points="250,0 520,0 380,70" fill="#EBCB6B"/><polygon points="420,0 520,0 520,120" fill="#E3A33B"/><polygon points="470,0 520,0 520,30" fill="#C8553D"/><polygon points="300,150 520,40 520,90" fill="#3C7E9E"/></svg>';
+  return '<svg class="shards" viewBox="0 0 520 260" aria-hidden="true"><polygon points="120,0 520,0 520,40 300,150" fill="#14B892"/><polygon points="250,0 520,0 380,70" fill="#FFC94D"/><polygon points="420,0 520,0 520,120" fill="#FF7A1A"/><polygon points="470,0 520,0 520,30" fill="#DB2E5B"/><polygon points="300,150 520,40 520,90" fill="#FF4F8B"/></svg>';
 }
 
 function render() {
@@ -1991,11 +2080,12 @@ function sessCard(s, a, rs) {
       let tb = '';
       if (it.timer) { const rk = s.id + '|' + key; TIMER_REG[rk] = { name: E.n, dose: it.dose, spec: it.timer, sid: s.id, key }; tb = '<button class="tbtn" data-a="timer" data-k="' + esc(rk) + '" aria-label="Timer für ' + esc(E.n) + ' öffnen"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l3 2M9 2h6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>' + esc(timerSummary(it.timer)) + '</button>'; }
       const sub = it.sub ? '<ol class="subex">' + it.sub.map(x => { const S2 = EX[x] || { n: x, d: '' }; return '<li><b>' + esc(S2.n) + '</b> – ' + esc(S2.d) + '</li>'; }).join('') + '</ol>' : '';
-      return '<li class="ex' + (chk[key] ? ' ok' : '') + '"><label class="ck"><input type="checkbox" data-chk="' + esc(s.id + '|' + key) + '"' + (chk[key] ? ' checked' : '') + '><span class="sr">' + esc(E.n) + ' erledigt</span></label><div class="exb"><div class="exh"><span class="exn">' + esc(E.n) + '</span>' + (it.dose ? '<span class="dose">' + esc(it.dose) + '</span>' : '') + tb + '</div><p class="exd">' + esc(E.d) + '</p>' + sub + '</div></li>';
+      return '<li class="ex' + (chk[key] ? ' ok' : '') + '"><label class="ck"><input type="checkbox" data-chk="' + esc(s.id + '|' + key) + '"' + (chk[key] ? ' checked' : '') + '><span class="sr">' + esc(E.n) + ' erledigt</span></label><div class="exb"><div class="exh"><span class="exn">' + esc(E.n) + '</span>' + (it.dose ? '<span class="dose">' + esc(it.dose) + '</span>' : '') + gradeChip(a, it, E) + tb + '</div><p class="exd">' + esc(E.d) + '</p>' + sub + '</div></li>';
     }).join('');
     return '<section class="part"><div class="ph"><span class="pt">' + esc(pt.t) + '</span>' + (pt.min ? '<span class="pm">' + pt.min + ' min</span>' : '') + '</div><ul class="exl">' + lis + '</ul></section>';
   }).join('');
   const openAttr = OPEN_FLOW.has(s.id) ? ' open' : '';
+  if (tot && !L && s.type !== 'fixed') h += '<div class="tmgo"><button class="btn" data-a="tmstart" data-sid="' + s.id + '">▶ Training starten</button><span>Vollbild mit Timer, Schritt für Schritt</span></div>';
   h += '<details class="flow" data-flow="' + s.id + '"' + openAttr + '><summary>Ablauf & Übungen' + (tot ? ' <span class="prog' + (got === tot ? ' full' : '') + '">' + got + '/' + tot + ' erledigt</span>' : '') + '</summary><div class="parts">' + partsHtml + '</div></details>';
   if (tot && got === tot && !L && s.type !== 'fixed') h += '<div class="alldone">Alle Übungen abgehakt. <button class="btn sm" data-a="st" data-id="' + s.id + '" data-v="done">Einheit als durchgeführt markieren</button></div>';
   // Feedback
@@ -2007,7 +2097,7 @@ function sessCard(s, a, rs) {
   }
   if (st === 'done') {
     h += '<div class="rpe" role="group" aria-label="Anstrengung 1 bis 10"><span class="l">Wie anstrengend? (RPE)</span>' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => '<button data-a="rpe" data-id="' + s.id + '" data-v="' + n + '" class="' + (n === b.rpe ? 'tgt' : '') + '" aria-pressed="' + (+L.rpe === n) + '" title="' + (n === b.rpe ? 'Zielwert' : '') + '">' + n + '</button>').join('') + '</div>';
-    h += '<div class="amp" role="group" aria-label="Schmerz-Ampel"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#2E8B57'], ['gelb', 'Gelb', '#E3A33B'], ['rot', 'Rot', '#C8553D']].map(x => '<button data-a="pain" data-id="' + s.id + '" data-v="' + x[0] + '" aria-pressed="' + ((L.pain || 'gruen') === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>';
+    h += '<div class="amp" role="group" aria-label="Schmerz-Ampel"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#2E8B57'], ['gelb', 'Gelb', '#FF7A1A'], ['rot', 'Rot', '#DB2E5B']].map(x => '<button data-a="pain" data-id="' + s.id + '" data-v="' + x[0] + '" aria-pressed="' + ((L.pain || 'gruen') === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>';
     h += '<input class="note-in" data-note="' + s.id + '" value="' + esc(L.note || '') + '" placeholder="Notiz: Was lief gut? Was ändere ich?" aria-label="Notiz zur Einheit">';
     h += '<div class="r1"><button class="linkbtn" data-a="logplan" data-id="' + s.id + '">Ort, Dauer, Grade ergänzen</button>' + (s.type === 'test' ? '<button class="btn sm" data-a="testadd" data-sid="' + s.id + '">Testwerte eintragen</button>' : '') + '</div>';
   }
@@ -2019,13 +2109,13 @@ function viewOver(a, rs) {
   const plan = a.plan, log = a.log || {}, p = a.profile;
   const t = todayIdx(plan);
   let h = '<h2 class="sec"><span class="n">1</span>Blockstruktur</h2><div class="panel"><div class="timeline">';
-  plan.weeks.forEach(w => { const b = plan.blocks[w.block]; const c = BLOCK_COL[b.key] || '#2F4858'; h += '<button class="tb' + (w.idx === S.week ? ' cur' : '') + '" data-a="gowk" data-w="' + w.idx + '" style="flex:1;background:' + c + ';opacity:' + (w.kind === 'deload' ? .55 : 1) + '" title="Woche ' + (w.idx + 1) + ': ' + esc(b.name) + ' – ' + w.label + '">' + (w.idx + 1) + '</button>'; });
-  h += '</div><div class="legend">' + plan.blocks.map((b, i) => '<span><i style="background:' + (BLOCK_COL[b.key] || '#2F4858') + '"></i>' + (i + 1) + '. ' + esc(b.name) + ' (' + b.len + ' Wo.)</span>').join('') + '<span><i style="background:#999;opacity:.5"></i>blass = Entlastung</span></div></div>';
+  plan.weeks.forEach(w => { const b = plan.blocks[w.block]; const c = BLOCK_COL[b.key] || '#6C3BFF'; h += '<button class="tb' + (w.idx === S.week ? ' cur' : '') + '" data-a="gowk" data-w="' + w.idx + '" style="flex:1;background:' + c + ';opacity:' + (w.kind === 'deload' ? .55 : 1) + '" title="Woche ' + (w.idx + 1) + ': ' + esc(b.name) + ' – ' + w.label + '">' + (w.idx + 1) + '</button>'; });
+  h += '</div><div class="legend">' + plan.blocks.map((b, i) => '<span><i style="background:' + (BLOCK_COL[b.key] || '#6C3BFF') + '"></i>' + (i + 1) + '. ' + esc(b.name) + ' (' + b.len + ' Wo.)</span>').join('') + '<span><i style="background:#999;opacity:.5"></i>blass = Entlastung</span></div></div>';
   // Kennzahlen
   const logged = Object.entries(log); const done = logged.filter(([, l]) => l.status === 'done'); const miss = logged.filter(([, l]) => l.status === 'missed');
   const rpes = done.map(([, l]) => +l.rpe).filter(x => x > 0);
-  const pastPlanned = rs.sessions.filter(s => s.day < t && !s.dropped).length;
-  h += '<h2 class="sec"><span class="n">2</span>Steuerung der Trainingsbelastung</h2><div class="stats"><div class="stat"><b>' + done.length + '</b><span>Einheiten durchgeführt</span></div><div class="stat"><b>' + miss.length + '</b><span>ausgefallen</span></div><div class="stat"><b>' + (rpes.length ? (rpes.reduce((x, y) => x + y, 0) / rpes.length).toFixed(1) : '–') + '</b><span>Ø RPE</span></div><div class="stat"><b>' + Math.round(rs.global * 100) + ' %</b><span>Gesamtumfang aktuell</span></div><div class="stat"><b>' + Math.max(0, pastPlanned - logged.filter(([id]) => rs.sessions.some(s => s.id === id && s.day < t)).length) + '</b><span>vergangene Einheiten ohne Rückmeldung</span></div></div>';
+  const pastPlanned = rs.sessions.filter(s => s.day < t && !s.dropped && !s.altRest && !s.cancelled && s.type !== 'extra').length;
+  h += '<h2 class="sec"><span class="n">2</span>Steuerung der Trainingsbelastung</h2><div class="stats"><div class="stat"><b>' + done.length + '</b><span>Einheiten durchgeführt</span></div><div class="stat"><b>' + miss.length + '</b><span>ausgefallen</span></div><div class="stat"><b>' + (rpes.length ? (rpes.reduce((x, y) => x + y, 0) / rpes.length).toFixed(1) : '–') + '</b><span>Ø RPE</span></div><div class="stat"><b>' + Math.round(rs.global * 100) + ' %</b><span>Gesamtumfang aktuell</span></div><div class="stat"><b>' + Math.max(0, pastPlanned - logged.filter(([id]) => rs.sessions.some(s => s.id === id && s.day < t && !s.dropped && !s.altRest && !s.cancelled && s.type !== 'extra')).length) + '</b><span>vergangene Einheiten ohne Rückmeldung</span></div></div>';
   h += '<div class="two" style="margin-top:18px"><div class="panel"><h3 class="sub" style="margin-top:0">Wochenlast (Session-RPE × Minuten)</h3>' + loadChart(plan, rs, log) + '<p class="help">Sprünge von mehr als ca. 20–30 % von Woche zu Woche vermeiden.</p></div>';
   h += '<div class="panel"><h3 class="sub" style="margin-top:0">Anpassungsfaktoren</h3><div class="tw"><table class="t"><thead><tr><th>Qualität</th><th>Faktor</th></tr></thead><tbody>' + CATS.map(c => '<tr><td>' + CAT_LABEL[c] + '</td><td>' + factorBar(rs.factors[c]) + '</td></tr>').join('') + '</tbody></table></div><p class="help">100 % = wie geplant. Einzelne Abweichungen ändern vorsichtig (±4–8 %), wiederholte Abweichungen in dieselbe Richtung deutlicher (±10–12 %).</p></div></div>';
   // Leistungsprofil
@@ -2056,11 +2146,11 @@ function loadChart(plan, rs, log) {
   [0, .5, 1].forEach(f => { const y = H - pb - (H - pb - pt) * f; g += '<line x1="' + pl + '" x2="' + (W - 6) + '" y1="' + y + '" y2="' + y + '" stroke="var(--line)"/><text x="' + (pl - 6) + '" y="' + (y + 4) + '" font-size="11" text-anchor="end" fill="var(--muted)">' + Math.round(max * f / 100) * 100 + '</text>'; });
   L.forEach((x, i) => {
     const xh = pl + i * bw; const hp = (H - pb - pt) * x.planned / max; const ha = (H - pb - pt) * x.actual / max;
-    g += '<rect x="' + (xh + bw * .12) + '" y="' + (H - pb - hp) + '" width="' + (bw * .38) + '" height="' + hp + '" fill="var(--soft)" stroke="#2F4858" stroke-width="1"/>';
-    g += '<rect x="' + (xh + bw * .5) + '" y="' + (H - pb - ha) + '" width="' + (bw * .38) + '" height="' + ha + '" fill="#C8553D"/>';
-    if (n <= 16 || i % 2 === 0) g += '<text x="' + (xh + bw / 2) + '" y="' + (H - 8) + '" font-size="11" text-anchor="middle" fill="' + (i === S.week ? '#C8553D' : 'var(--muted)') + '" font-weight="' + (i === S.week ? 700 : 400) + '">' + (i + 1) + '</text>';
+    g += '<rect x="' + (xh + bw * .12) + '" y="' + (H - pb - hp) + '" width="' + (bw * .38) + '" height="' + hp + '" fill="var(--soft)" stroke="#6C3BFF" stroke-width="1"/>';
+    g += '<rect x="' + (xh + bw * .5) + '" y="' + (H - pb - ha) + '" width="' + (bw * .38) + '" height="' + ha + '" fill="#DB2E5B"/>';
+    if (n <= 16 || i % 2 === 0) g += '<text x="' + (xh + bw / 2) + '" y="' + (H - 8) + '" font-size="11" text-anchor="middle" fill="' + (i === S.week ? '#DB2E5B' : 'var(--muted)') + '" font-weight="' + (i === S.week ? 700 : 400) + '">' + (i + 1) + '</text>';
   });
-  g += '</svg><div class="legend"><span><i style="background:var(--soft);border:1px solid #2F4858"></i>geplant (angepasst)</span><span><i style="background:#C8553D"></i>tatsächlich</span></div>';
+  g += '</svg><div class="legend"><span><i style="background:var(--soft);border:1px solid #6C3BFF"></i>geplant (angepasst)</span><span><i style="background:#DB2E5B"></i>tatsächlich</span></div>';
   return g;
 }
 function radar(p) {
@@ -2070,9 +2160,9 @@ function radar(p) {
   let g = '<svg viewBox="-50 0 440 330" style="width:100%;max-width:460px;height:auto;display:block;margin:auto" role="img" aria-label="Leistungsprofil als Spinnennetz">';
   [1, 2, 3, 4, 5].forEach(v => { g += '<polygon points="' + R.map((_, i) => pt(i, v).join(',')).join(' ') + '" fill="none" stroke="var(--line)"/>'; });
   R.forEach((x, i) => { const [x2, y2] = pt(i, 5); g += '<line x1="' + cx + '" y1="' + cy + '" x2="' + x2 + '" y2="' + y2 + '" stroke="var(--line)"/>'; const [lx, ly] = pt(i, 6.15); g += '<text x="' + lx + '" y="' + ly + '" font-size="11" text-anchor="' + (Math.abs(lx - cx) < 10 ? 'middle' : lx > cx ? 'start' : 'end') + '" dominant-baseline="middle" fill="var(--ink)">' + SHORT[x[0]] + ' ' + (+p.ratings[x[0]] || '') + '</text>'; });
-  g += '<polygon points="' + R.map((x, i) => pt(i, +p.ratings[x[0]] || 0).join(',')).join(' ') + '" fill="rgba(74,155,192,.28)" stroke="#2F4858" stroke-width="2"/>';
-  R.forEach((x, i) => { const v = +p.ratings[x[0]]; const [px, py] = pt(i, v); g += '<circle cx="' + px + '" cy="' + py + '" r="4" fill="' + (v <= 2 ? '#C8553D' : v >= 4 ? '#E3A33B' : '#2F4858') + '"/>'; });
-  return g + '</svg><div class="legend" style="justify-content:center"><span><i style="background:#C8553D;border-radius:50%"></i>Schwäche</span><span><i style="background:#E3A33B;border-radius:50%"></i>Stärke</span></div>';
+  g += '<polygon points="' + R.map((x, i) => pt(i, +p.ratings[x[0]] || 0).join(',')).join(' ') + '" fill="rgba(108,59,255,.18)" stroke="#6C3BFF" stroke-width="2"/>';
+  R.forEach((x, i) => { const v = +p.ratings[x[0]]; const [px, py] = pt(i, v); g += '<circle cx="' + px + '" cy="' + py + '" r="4" fill="' + (v <= 2 ? '#DB2E5B' : v >= 4 ? '#FF7A1A' : '#6C3BFF') + '"/>'; });
+  return g + '</svg><div class="legend" style="justify-content:center"><span><i style="background:#DB2E5B;border-radius:50%"></i>Schwäche</span><span><i style="background:#FF7A1A;border-radius:50%"></i>Stärke</span></div>';
 }
 
 function viewProfile(a) {
@@ -2153,9 +2243,13 @@ function setLog(id, patch) {
   }
 }
 
+function chkStore(a, sid) {
+  if (String(sid).startsWith('own:')) { const o = (a.own || []).find(x => 'own:' + x.id === sid); if (o) { o.chk = o.chk || {}; o.t = new Date().toISOString(); return o.chk; } return {}; }
+  a.checks = a.checks || {}; a.checks[sid] = a.checks[sid] || {}; return a.checks[sid];
+}
 function setCheck(sid, key, val) {
-  const a = S.athletes[S.cur]; a.checks = a.checks || {}; a.checks[sid] = a.checks[sid] || {};
-  if (val) a.checks[sid][key] = true; else delete a.checks[sid][key];
+  const a = S.athletes[S.cur]; const C = chkStore(a, sid);
+  if (val) C[key] = true; else delete C[key];
   OPEN_FLOW.add(sid); markDirty();
   const y = window.scrollY; render(); window.scrollTo(0, y);
 }
@@ -2169,7 +2263,7 @@ function extraForm(idx) {
     '<label class="field"><span>Was wurde trainiert?</span><select data-xf="kind">' + Object.entries(EXTRA_KINDS).map(([k, v]) => '<option value="' + k + '"' + (f.kind === k ? ' selected' : '') + '>' + esc(v) + '</option>').join('') + '</select></label>' +
     '<label class="field"><span>Dauer</span><select data-xf="dur">' + [20, 30, 45, 60, 75, 90, 120, 150, 180, 240].map(m => '<option value="' + m + '"' + (+f.dur === m ? ' selected' : '') + '>' + m + ' min</option>').join('') + '</select></label></div>' +
     '<div class="rpe" role="group" aria-label="Anstrengung" style="margin-top:12px"><span class="l">Wie anstrengend? (RPE)</span>' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => '<button type="button" data-a="xrpe" data-v="' + n + '" aria-pressed="' + (+f.rpe === n) + '">' + n + '</button>').join('') + '</div>' +
-    '<div class="amp" role="group" aria-label="Schmerz-Ampel" style="margin-top:10px"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#2E8B57'], ['gelb', 'Gelb', '#E3A33B'], ['rot', 'Rot', '#C8553D']].map(x => '<button type="button" data-a="xpain" data-v="' + x[0] + '" aria-pressed="' + (f.pain === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>' +
+    '<div class="amp" role="group" aria-label="Schmerz-Ampel" style="margin-top:10px"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#2E8B57'], ['gelb', 'Gelb', '#FF7A1A'], ['rot', 'Rot', '#DB2E5B']].map(x => '<button type="button" data-a="xpain" data-v="' + x[0] + '" aria-pressed="' + (f.pain === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>' +
     '<input class="note-in" style="margin-top:10px" data-xf="note" value="' + esc(f.note || '') + '" placeholder="Notiz, z. B. spontan mit Freunden gebouldert" aria-label="Notiz">' +
     '<p class="help" style="margin:8px 0 0">Harte Kletter- und Fingereinheiten (RPE ab 7) verschieben bzw. entschärfen harte Einheiten am Folgetag. Wird ein Ruhetag „verbraucht“, entfällt die unwichtigste spätere Einheit der Woche.</p>' +
     '<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn sm" data-a="savex">Einheit eintragen</button><button class="btn ghost sm" data-a="cancelx">Abbrechen</button></div></div>';
@@ -2246,8 +2340,8 @@ function buildPDF(scope, withDesc) {
   const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ unit: 'mm', format: 'a4', compress: true });
   const W = 210, H = 297, M = 16, CW = W - 2 * M;
-  const C = { blue: [47, 72, 88], red: [200, 85, 61], ink: [30, 43, 56], muted: [91, 104, 115], line: [217, 227, 235], soft: [236, 240, 243], callout: [252, 243, 212], cink: [138, 106, 18], yellow: [235, 203, 107], gold: [227, 163, 59], cyan: [74, 155, 192], ok: [46, 139, 87], white: [255, 255, 255], slate: [91, 104, 115] };
-  const COLS = { red: C.red, gold: C.gold, cyan: C.cyan, blue: C.blue, slate: C.slate, ink: C.ink, fixed: [138, 153, 166] };
+  const C = { blue: [108, 59, 255], red: [219, 46, 91], ink: [27, 19, 64], muted: [94, 87, 132], line: [226, 220, 250], soft: [236, 230, 255], callout: [255, 235, 221], cink: [154, 63, 0], yellow: [255, 201, 77], gold: [255, 122, 26], cyan: [20, 184, 146], ok: [46, 139, 87], white: [255, 255, 255], slate: [94, 87, 132] };
+  const COLS = { red: C.red, gold: C.gold, cyan: C.cyan, blue: C.blue, slate: C.slate, ink: C.ink, fixed: [154, 148, 184] };
   const pt = 0.3528; let y = 0; let section = '';
   const T = pdfText;
   const font = (st, sz, col) => { doc.setFont('helvetica', st || 'normal'); doc.setFontSize(sz); doc.setTextColor(...(col || C.ink)); };
@@ -2294,14 +2388,14 @@ function buildPDF(scope, withDesc) {
   /* ---- Titelseite ---- */
   section = 'Trainingsplan';
   doc.setFillColor(...C.blue); doc.rect(0, 0, W, 100, 'F');
-  doc.setFillColor(...C.cyan); doc.triangle(75, 0, W, 0, W, 18, 'F'); doc.triangle(105, 58, W, 18, W, 42, 'F'); doc.setFillColor(21, 146, 198); doc.triangle(105, 58, W, 18, 75, 0, 'F');
+  doc.setFillColor(...C.cyan); doc.triangle(75, 0, W, 0, W, 18, 'F'); doc.triangle(105, 58, W, 18, W, 42, 'F'); doc.setFillColor(255, 79, 139); doc.triangle(105, 58, W, 18, 75, 0, 'F');
   doc.setFillColor(...C.yellow); doc.triangle(120, 0, W, 0, 170, 30, 'F');
   doc.setFillColor(...C.gold); doc.triangle(178, 0, W, 0, W, 50, 'F');
   doc.setFillColor(...C.red); doc.triangle(198, 0, W, 0, W, 12, 'F');
   font('bold', 8, C.yellow); doc.text('TRAININGSBUCH KLETTERN', M, 50, { charSpace: 0.8 });
   font('bold', 26, C.white); doc.text('Trainingsplan', M, 63);
   font('bold', 18, C.white); doc.text(T(p.name || ''), M, 73);
-  font('normal', 10, [227, 241, 250]);
+  font('normal', 10, [232, 224, 255]);
   doc.text(T(GOALS.find(g => g[0] === p.goalType)[1] + (p.goalGrade ? ' – ' + p.goalGrade : '')), M, 81);
   doc.text(T(STAGE_LABEL[perm.st] + ' · ' + LEVEL_LABEL[perm.lvl] + ' · ' + plan.weeks.length + ' Wochen ab ' + fmtDate(parseDate(plan.start)) + parseDate(plan.start).getFullYear()), M, 87);
   doc.text(T('Stand: ' + new Date().toLocaleDateString('de-DE')), M, 93);
@@ -2396,7 +2490,7 @@ function buildPDF(scope, withDesc) {
         if (ck[key]) { doc.setDrawColor(...C.ok); doc.setLineWidth(0.6); doc.line(M + 8.6, y + 2.3, M + 9.5, y + 3.3); doc.line(M + 9.5, y + 3.3, M + 11, y + 1); doc.setLineWidth(0.3); }
         font('bold', 9.5, C.ink); const nm = T(E.n); doc.text(nm, M + 14, y + 3.4);
         const nw = doc.getTextWidth(nm);
-        const doseTxt = T((it.dose || '') + (it.timer ? '  |  Zeitvorgabe: ' + timerSummary(it.timer) : ''));
+        const grH = gradeHint(a, E.n + ' ' + (it.dose || '') + ' ' + E.d); const doseTxt = T((it.dose || '') + (grH ? '  |  ' + grH : '') + (it.timer ? '  |  Zeitvorgabe: ' + timerSummary(it.timer) : ''));
         font('normal', 9, C.blue);
         const dl = doc.splitTextToSize(doseTxt, CW - 14 - nw - 4);
         if (nw + 4 + doc.getTextWidth(doseTxt) <= CW - 14) { doc.text(doseTxt, M + 14 + nw + 3, y + 3.4); y += 5; }
@@ -2467,7 +2561,7 @@ function finishTimer() {
   TT.running = false; TT.done = true; stopTick(); lockWake(false);
   beep(880, 0.2); setTimeout(() => beep(1175, 0.4), 220); vib([150, 80, 150, 80, 300]);
   const R = TT.R; const a = S.athletes[S.cur];
-  if (a) { a.checks = a.checks || {}; a.checks[R.sid] = a.checks[R.sid] || {}; a.checks[R.sid][R.key] = true; OPEN_FLOW.add(R.sid); markDirty(); const y = window.scrollY; render(); window.scrollTo(0, y); }
+  if (a) { chkStore(a, R.sid)[R.key] = true; OPEN_FLOW.add(R.sid); markDirty(); const y = window.scrollY; render(); window.scrollTo(0, y); }
   drawTimer();
 }
 function remainingTotal() { let t = TT.phases[TT.i].kind === 'manual' ? 0 : Math.max(0, TT.left) / 1000; for (let j = TT.i + 1; j < TT.phases.length; j++) t += TT.phases[j].sec; return t; }
@@ -2578,7 +2672,7 @@ const TB_BER = [
   { k: 'kr', n: 'Kraft & Athletik', d: ['Fingerboard', 'Campusboard', 'Krafttraining', 'Athletik / Stabi'] },
   { k: 'au', n: 'Ausdauer', d: ['Laufen', 'Rad', 'Wandern / Bergsteigen', 'Skitour', 'Schwimmen'] },
   { k: 're', n: 'Ausgleich & Regeneration', d: ['Yoga', 'Mobility / Dehnen', 'Physio / Prävention', 'Andere Sportart'] }];
-const TB_BCOL = { kl: '#C8553D', kr: '#7D5BA6', au: '#3E8E63', re: '#4A9BC0' };
+const TB_BCOL = { kl: '#DB2E5B', kr: '#FF7A1A', au: '#3E8E63', re: '#14B892' };
 const TB_UMG = ['Halle', 'Fels', 'Zuhause', 'Studio', 'Outdoor'];
 const TB_DEFU = { 'Seilklettern': 'Halle', 'Bouldern': 'Halle', 'Systemboard': 'Halle', 'Speed': 'Halle', 'Mehrseillänge / alpin': 'Fels', 'Eisklettern': 'Outdoor', 'Fingerboard': 'Zuhause', 'Campusboard': 'Halle', 'Krafttraining': 'Studio', 'Athletik / Stabi': 'Zuhause', 'Laufen': 'Outdoor', 'Rad': 'Outdoor', 'Wandern / Bergsteigen': 'Outdoor', 'Skitour': 'Outdoor', 'Schwimmen': 'Studio', 'Yoga': 'Zuhause', 'Mobility / Dehnen': 'Zuhause', 'Physio / Prävention': 'Studio', 'Andere Sportart': 'Outdoor' };
 const TB_SP = ['Maximalkraft', 'Schnellkraft / Power', 'Kraftausdauer', 'Grundlagenausdauer (ARC)', 'Athletik / Grundkraft', 'Technik / Bewegung', 'Projektieren / Leistung am Limit', 'Leistungstest', 'Regeneration'];
@@ -2654,7 +2748,7 @@ const TB_KIND2A = { bouldern_hart: 'Bouldern', bouldern_locker: 'Bouldern', seil
 
 /* ---------- Datenzugriff ---------- */
 function tbNormalize(a) {
-  a.entries = a.entries || []; a.tests = a.tests || []; a.status = a.status || {}; a.goals = a.goals || {}; a.years = a.years || []; a.pastPlans = a.pastPlans || [];
+  a.entries = a.entries || []; a.own = a.own || []; a.tests = a.tests || []; a.status = a.status || {}; a.goals = a.goals || {}; a.years = a.years || []; a.pastPlans = a.pastPlans || [];
   if (a.extras && a.extras.length && a.plan) {
     a.extras.forEach(x => { if (a.entries.some(e => e.id === x.id)) return; const ar = TB_KIND2A[x.kind] || 'Andere Sportart'; a.entries.push({ id: x.id, d: isoDate(dayDate(a.plan, +x.day)), b: tbBer(ar), a: ar, u: x.kind === 'fels' ? 'Fels' : TB_DEFU[ar], m: +x.dur || 60, rpe: +x.rpe || null, pain: x.pain || 'gruen', note: x.note || '', t: x.ts || tbNow() }); });
   }
@@ -2845,6 +2939,7 @@ function tbViewTeam() {
   let h = tbOpener(list.length ? (nRed ? nRed + ' von ' + list.length + ' Athlet:innen brauchen Aufmerksamkeit' : nWarn ? nWarn + ' Hinweise in deiner Gruppe' : 'Alles im grünen Bereich') : 'Deine Trainingsgruppe', 'Belastung, Planerfüllung und Schmerz-Ampel aller Athlet:innen auf einen Blick. Plan erstellen, als Datei senden, Rückmeldungen wieder einlesen.', 'TRAINERMODUS');
   h += tbModeSwitch();
   h += '<div class="rowbtn"><button class="btn" data-a="new">Athlet:in anlegen</button><label class="btn ghost" style="cursor:pointer">Rückmeldung einlesen<input type="file" accept=".json,application/json" multiple data-a="import" class="sr"></label>' + (groups.length ? '<select class="inp grpsel" data-a="grp" aria-label="Gruppe filtern"><option value="">Alle Gruppen</option>' + groups.map(x => '<option' + (x === g ? ' selected' : '') + '>' + esc(x) + '</option>').join('') + '</select>' : '') + '</div>';
+  h += psTrainerBar();
   if (!list.length) { h += '<div class="empty">Noch keine Athlet:innen. Lege ein Profil an und erstelle einen Plan – oder lies eine Datei ein, die dir jemand geschickt hat.</div>' + tbExchangeHelp(); return h; }
   h += '<div class="tw"><table class="t team"><thead><tr><th>Athlet:in</th><th class="n">Letzte Einheit</th><th class="n">7 Tage</th><th class="n" title="Belastung der letzten 7 Tage im Verhältnis zum Wochenschnitt der letzten 4 Wochen">Belastung</th><th class="n">Plan</th><th>Hinweise</th></tr></thead><tbody>';
   list.forEach(({ a, f }) => {
@@ -2879,15 +2974,42 @@ function tbNoPlan(a) {
 function tbViewPlanTab(a) {
   const rs = tbRS(a), plan = a.plan, wk = plan.weeks[S.week], bl = plan.blocks[wk.block];
   let h = '<div class="timeline" style="margin-bottom:14px">';
-  plan.weeks.forEach(w => { const b = plan.blocks[w.block]; h += '<button class="tb' + (w.idx === S.week ? ' cur' : '') + '" data-a="gowk" data-w="' + w.idx + '" style="flex:1;background:' + (BLOCK_COL[b.key] || '#2F4858') + ';opacity:' + (w.kind === 'deload' ? .55 : 1) + '" title="Woche ' + (w.idx + 1) + ': ' + esc(b.name) + '">' + (w.idx + 1) + '</button>'; });
-  h += '</div>';
+  plan.weeks.forEach(w => { const b = plan.blocks[w.block]; h += '<button class="tb' + (w.idx === S.week ? ' cur' : '') + '" data-a="gowk" data-w="' + w.idx + '" style="flex:1;background:' + (BLOCK_COL[b.key] || '#6C3BFF') + ';opacity:' + (w.kind === 'deload' ? .55 : 1) + '" title="Woche ' + (w.idx + 1) + ': ' + esc(b.name) + '">' + (w.idx + 1) + '</button>'; });
+  h += '</div><div class="rowbtn" style="margin:0 0 14px"><button class="btn ghost sm" data-a="psics">In den Kalender übernehmen (.ics)</button></div>';
   return h + viewWeek(a, rs, wk, bl);
 }
 
 /* ---------- Heute ---------- */
+function tbHello(a, E) {
+  const now = new Date(), today = tbToday(); const p = a.profile || {};
+  const first = (p.name || '').trim().split(/\s+/)[0];
+  let wk = '', todays = [], rs = null, t = -1;
+  if (a.plan) { t = todayIdx(a.plan); rs = tbRS(a); if (t >= 0 && t < a.plan.weeks.length * 7) wk = ' · Woche ' + (Math.floor(t / 7) + 1) + ' von ' + a.plan.weeks.length; todays = rs.sessions.filter(s => s.day === t && !s.dropped && !s.altRest && !s.cancelled && s.type !== 'extra' && s.type !== 'fixed'); }
+  const own = ownList(a).filter(o => o.d === today && !o.done);
+  const st = (a.status || {})[today];
+  let line;
+  if (st === 'krank' || st === 'verl') line = 'gute Besserung – heute ist Pause.';
+  else if (todays.length) { const s0 = todays[0], L = (a.log || {})[s0.id]; line = L && L.status === 'done' ? 'stark, ' + TYPES[s0.type].name + ' ist erledigt.' : 'heute steht ' + TYPES[s0.type].name + ' an.'; }
+  else if (own.length) line = 'heute steht „' + own[0].title + '“ an.';
+  else if (a.plan && t >= 0 && t < a.plan.weeks.length * 7) line = 'heute ist Erholung angesagt.';
+  else line = 'was trainierst du heute?';
+  let h = '<p class="hello-d">' + now.toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }) + wk + '</p><h1 class="hello">' + (first ? 'Hi ' + esc(first) + ', ' : 'Hi, ') + esc(line) + '</h1>';
+  // Wochenstreifen Mo–So
+  const mon = addDays(new Date(today + 'T12:00:00'), -((now.getDay() + 6) % 7));
+  const doneD = new Set(E.map(e => e.d));
+  h += '<div class="wstrip" aria-label="Diese Woche">';
+  ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'].forEach((n, i) => {
+    const d = addDays(mon, i), iso = isoDate(d); let cls = '';
+    if (doneD.has(iso)) cls = 'done';
+    else if (iso >= today && ((rs && a.plan && rs.sessions.some(s => isoDate(dayDate(a.plan, s.day)) === iso && !s.dropped && !s.altRest && !s.cancelled && s.type !== 'extra')) || ownList(a).some(o => o.d === iso))) cls = 'plan';
+    h += '<div class="d ' + cls + (iso === today ? ' today' : '') + '"><small>' + n + '</small><b>' + d.getDate() + '</b><i></i></div>';
+  });
+  return h + '</div>';
+}
 function tbViewToday(a) {
   const today = tbToday(); const E = tbEntries(a); const st = (a.status || {})[today];
-  let h = '<h2 class="sec">' + new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' }) + '</h2>';
+  let h = psBackupBanner(a) + tbHello(a, E);
+  const qbq = qbState(); if (qbq) h += '<div class="psbanner live" role="status"><div><b>' + (qbq.kind === 'u' ? 'Routen' : 'Boulder') + '-Zählung läuft</b><span>' + Object.values(qbq.g).reduce((x, z) => x + z, 0) + ' geschafft bisher</span></div><button class="btn sm" data-a="qbstart">Weiterzählen</button></div>';
   let planned = [];
   if (a.plan) {
     const t = todayIdx(a.plan), rs = tbRS(a);
@@ -2903,10 +3025,14 @@ function tbViewToday(a) {
     } else if (t < 0) h += '<div class="panel">Der Plan startet am ' + fmtDate(parseDate(a.plan.start)) + '. Bis dahin kannst du frei trainieren und im Logbuch eintragen.</div>';
     else h += '<div class="panel">Der Plan ist abgeschlossen. Im Profil kannst du einen neuen Plan erstellen – der alte bleibt im Logbuch und in der Auswertung erhalten.</div>';
   } else h += '<div class="panel">Kein Trainingsplan aktiv. Trag deine Einheiten ins Logbuch ein – oder <button class="linkbtn" data-a="edit" data-id="' + a.id + '">erstelle einen Plan</button>.</div>';
-  const free = E.filter(e => e.d === today && e.src === 'free');
-  h += '<h3 class="sub">' + (planned.length ? 'Zusätzlich trainiert?' : 'Einheit eintragen') + '</h3>';
+  const own = ownList(a).filter(o => o.d === today);
+  if (own.length) { h += '<h3 class="sub">Deine eigene Einheit</h3>'; own.forEach(o => { h += ownCard(o, a); }); }
+  const free = E.filter(e => e.d === today && e.src === 'free' && !own.some(o => o.done === e.id));
+  h += '<h3 class="sub">' + (planned.length || own.length ? 'Zusätzlich trainieren?' : 'Eigene Einheit') + '</h3>';
   if (free.length) h += tbRows(free);
-  h += '<div class="rowbtn"><button class="btn" data-a="logadd" data-d="' + today + '">+ Einheit eintragen</button></div>';
+  h += '<div class="rowbtn"><button class="btn" data-a="ownnew" data-d="' + today + '">+ Einheit planen</button><button class="btn ghost" data-a="logadd" data-d="' + today + '">+ Einheit nachtragen</button>' + (qbq ? '' : '<button class="btn ghost" data-a="qbstart">Boulder zählen</button>') + '</div><p class="help" style="margin-top:6px">Planen: Übungen aus dem Katalog wählen, mit Timer trainieren und danach eintragen. Nachtragen: schon erledigtes Training direkt dokumentieren. Boulder zählen: in der Halle nach jedem Boulder nur den Grad antippen.</p>';
+  const nextOwn = ownList(a).filter(o => o.d > today && !o.done).sort((x, y) => x.d < y.d ? -1 : 1).slice(0, 5);
+  if (nextOwn.length) h += '<h3 class="sub">Geplante eigene Einheiten</h3><ul class="nextl">' + nextOwn.map(o => '<li><span>' + tbDE(o.d).slice(0, 6) + '</span><b>' + esc(o.title) + '</b><em>ca. ' + ownMin(o) + ' min · <button class="linkbtn" data-a="ownedit" data-id="' + esc(o.id) + '">bearbeiten</button></em></li>').join('') + '</ul>';
   h += '<div class="field" style="margin-top:18px"><span>Tagesstatus</span><div class="chips">' + TB_STS.concat([['', 'Kein Status']]).map(s => '<button class="altopt' + (((st && st.st) || '') === s[0] ? ' on' : '') + '" data-a="dstat" data-d="' + today + '" data-v="' + s[0] + '">' + s[1] + '</button>').join('') + '</div><span class="help">Krank oder verletzt: Die heutigen Einheiten gelten als ausgefallen, der Plan verschiebt Wichtiges.</span></div>';
   const ac = tbAcwr(E);
   const wkE = E.filter(e => tbWk(e.d) === tbWk(today) && e.d.slice(0, 4) === today.slice(0, 4));
@@ -2953,7 +3079,7 @@ function tbCal(a, L) {
 /* ---------- Auswertung ---------- */
 let TB_CMP = null;
 function tbViewStats(a) {
-  const E = tbEntries(a); let h = tbYearTabs(a, E); const y = S.year;
+  const E = tbEntries(a); let h = tbYearTabs(a, E) + '<div class="rowbtn" style="margin:0 0 6px"><button class="btn ghost sm" data-a="rpdf" data-k="stats">Auswertung als PDF</button></div>'; const y = S.year;
   const L = E.filter(e => e.d.startsWith(y + '')); const S1 = tbStats(L, a.status, y);
   const cut = y === new Date().getFullYear() ? tbToday().slice(5) : '12-31';
   const P = tbStats(E.filter(e => e.d.startsWith((y - 1) + '') && e.d.slice(5) <= cut), {}, y - 1); const hp = P.n > 0 && S1.n > 0;
@@ -3083,7 +3209,7 @@ function tbDrawCmp() {
 /* ---------- Profil-Tab ---------- */
 function tbViewProfileTab(a) {
   let h = viewProfile(a);
-  h += '<h2 class="sec">Teilen</h2><div class="panel"><p class="lead" style="margin-top:0">Die Datei enthält Profil, Plan, Logbuch, Testwerte und Zielwerte dieser Person. Beim Einlesen werden beide Stände zusammengeführt – Einträge der Gegenseite kommen dazu, nichts wird überschrieben.</p><div class="rowbtn" style="margin:0"><button class="btn" data-a="share" data-k="' + (S.mode === 'trainer' ? 'plan' : 'feedback') + '">' + (S.mode === 'trainer' ? 'An Athlet:in senden' : 'An Trainer:in senden') + '</button><label class="btn ghost" style="cursor:pointer">Datei einlesen<input type="file" accept=".json,application/json" data-a="import" class="sr"></label></div></div>';
+  h += '<h2 class="sec">Teilen</h2><div class="panel"><p class="lead" style="margin-top:0">Die Datei enthält Profil, Plan, Logbuch, Testwerte und Zielwerte dieser Person. Beim Einlesen werden beide Stände zusammengeführt – Einträge der Gegenseite kommen dazu, nichts wird überschrieben.</p><div class="rowbtn" style="margin:0"><button class="btn" data-a="share" data-k="' + (S.mode === 'trainer' ? 'plan' : 'feedback') + '">' + (S.mode === 'trainer' ? 'An Athlet:in senden' : 'An Trainer:in senden') + '</button><label class="btn ghost" style="cursor:pointer">Datei einlesen<input type="file" accept=".json,application/json" data-a="import" class="sr"></label><button class="btn ghost" data-a="rpdf" data-k="both">Als PDF: Profil &amp; Auswertung</button></div></div>' + psShareBox(a);
   return h;
 }
 
@@ -3120,7 +3246,7 @@ function tbDrawForm() {
   h += '<div class="grid" style="margin-top:12px"><label class="field"><span>Ort / Bezeichnung</span><input data-f="o" list="tbOrte" maxlength="80" value="' + esc(F.o || '') + '" placeholder="frei, z. B. Halle, Gebiet"><datalist id="tbOrte">' + os.map(o => '<option value="' + esc(o) + '">').join('') + '</datalist></label><label class="field"><span>Trainingsschwerpunkt</span><select data-f="sp"><option value="">–</option>' + TB_SP.map(x => '<option' + (x === F.sp ? ' selected' : '') + '>' + esc(x) + '</option>').join('') + '</select></label></div>';
   h += '<div class="field" style="margin-top:12px"><span>Fokus <em>(Leistungsfaktoren, mehrere möglich)</em></span><div class="chips">' + RATINGS.map(([k, l]) => '<button type="button" class="altopt' + (F.fk.includes(k) ? ' on' : '') + '" data-a="ffk" data-v="' + k + '">' + esc(l) + '</button>').join('') + '</div></div>';
   h += '<div class="rpe" style="margin-top:14px"><span class="l">Wie anstrengend? (RPE)</span>' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => '<button type="button" data-a="frpe" data-v="' + n + '" class="' + (F.planRpe === n ? 'tgt' : '') + '" aria-pressed="' + (+F.rpe === n) + '">' + n + '</button>').join('') + '</div>';
-  h += '<div class="amp" style="margin-top:10px"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#3E8E63'], ['gelb', 'Gelb', '#E3A33B'], ['rot', 'Rot', '#C8553D']].map(x => '<button type="button" data-a="fpain" data-v="' + x[0] + '" aria-pressed="' + ((F.pain || 'gruen') === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>';
+  h += '<div class="amp" style="margin-top:10px"><span class="l">Schmerz-Ampel</span>' + [['gruen', 'Grün', '#3E8E63'], ['gelb', 'Gelb', '#FF7A1A'], ['rot', 'Rot', '#DB2E5B']].map(x => '<button type="button" data-a="fpain" data-v="' + x[0] + '" aria-pressed="' + ((F.pain || 'gruen') === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div>';
   if (sc) h += '<div class="field" style="margin-top:14px"><span>' + (sc === 'u' ? 'Routen / Seillängen' : 'Boulder') + ' <em>(Grade antippen: +1, „−“ zieht ab)</em></span><input type="number" min="0" data-f="r" value="' + (grSum || F.r || '') + '" style="max-width:120px"><div class="grs">' + SC.map(g => '<div class="gr' + (F.g[g] ? ' on' : '') + '"><button type="button" class="p" data-a="fg" data-v="' + esc(g) + '">' + esc(g) + '<small>' + (F.g[g] || 0) + '×</small></button><button type="button" class="mi" data-a="fgm" data-v="' + esc(g) + '" aria-label="' + esc(g) + ' minus">−</button></div>').join('') + '</div></div>';
   h += '<label class="field" style="margin-top:12px"><span>Notiz</span><input data-f="note" value="' + esc(F.note || '') + '" placeholder="Was lief gut? Was ändere ich?"></label>';
   h += '<div class="rowbtn" style="justify-content:space-between;margin:16px 0 0">' + (F.id ? '<button class="btn ghost del" data-a="fdel">' + (plan ? 'Als nicht durchgeführt markieren' : 'Löschen') + '</button>' : '<span></span>') + '<span style="display:flex;gap:8px"><button class="btn ghost" data-a="dlgclose">Abbrechen</button><button class="btn" data-a="fsave">Speichern</button></span></div>';
@@ -3145,7 +3271,7 @@ function tbSaveForm() {
   } else {
     const e = Object.assign({ id: F.id || uid(), d: F.d, m: F.m || 0, rpe: F.rpe ? +F.rpe : null, pain: F.pain || 'gruen', note: F.note || '', t: tbNow() }, core);
     if (+e.d.slice(0, 4) !== S.year) S.year = +e.d.slice(0, 4);
-    fresh = tbNotesDiff(a, () => { const i = a.entries.findIndex(x => x.id === e.id); if (i >= 0) a.entries[i] = e; else a.entries.push(e); });
+    fresh = tbNotesDiff(a, () => { const i = a.entries.findIndex(x => x.id === e.id); if (i >= 0) a.entries[i] = e; else a.entries.push(e); if (F.own) { const o = (a.own || []).find(x => x.id === F.own); if (o) { o.done = e.id; o.t = tbNow(); } } });
   }
   tbClose(); const y = window.scrollY; render(); window.scrollTo(0, y);
   toast(fresh.length ? '<b>Gespeichert – Plan angepasst</b><ul>' + fresh.slice(0, 3).map(n => '<li>' + esc(n.text) + '</li>').join('') + '</ul>' : 'Gespeichert.', fresh.length ? 7000 : 2200);
@@ -3261,7 +3387,7 @@ function tbMerge(L, R) {
     L.checks = L.checks || {}; Object.entries(R.checks || {}).forEach(([k, v]) => { L.checks[k] = Object.assign({}, v, L.checks[k] || {}); });
   }
   const byId = (A, B, ts) => { const m = new Map(A.map(x => [x.id, x])); B.forEach(x => { const l = m.get(x.id); if (!l || tbNewer(x[ts], l[ts])) m.set(x.id, x); }); return [...m.values()]; };
-  L.entries = byId(L.entries, R.entries, 't'); L.tests = byId(L.tests, R.tests, 't');
+  L.entries = byId(L.entries, R.entries, 't'); L.own = byId(L.own || [], R.own || [], 't'); L.tests = byId(L.tests, R.tests, 't');
   Object.entries(R.status || {}).forEach(([d, v]) => { const l = L.status[d]; if (!l || tbNewer(v.t, l.t)) L.status[d] = v; });
   Object.entries(R.goals || {}).forEach(([y, g]) => { const l = L.goals[y]; if (!l || tbNewer(g.t, l.t)) L.goals[y] = g; });
   L.years = [...new Set((L.years || []).concat(R.years || []))];
@@ -3338,6 +3464,698 @@ document.addEventListener('change', e => {
 document.addEventListener('input', e => { const t = e.target; if (t.dataset && t.dataset.a === 'fq') { S.fq = t.value; clearTimeout(S.fqT); S.fqT = setTimeout(() => { const pos = t.selectionStart; render(); const n = document.querySelector('[data-a=fq]'); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (x) { } } }, 250); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { const d = document.getElementById('tbdlg'); if (d && !d.hidden) tbClose(); } });
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); S.installEvt = e; if (S.view === 'home') render(); });
+
+/* ================= Eigene Einheiten planen & konkrete Grade =================
+   a.own = [{ id, d, title, tpl, items:[{ex,dose,timer,sub,src}], chk:{}, done:entryId|null, t, del }] */
+
+/* ---------- Konkrete Grade statt „nahe am Maximum“ ---------- */
+function tbCurMax(a) {
+  const p = (a && a.profile) || {};
+  let b = p.boulderMax != null && p.boulderMax !== '' ? +p.boulderMax : -1, r = p.routeMax != null && p.routeMax !== '' ? +p.routeMax : -1;
+  try {
+    const lim = isoDate(addDays(new Date(), -365));
+    tbEntries(a).forEach(e => {
+      if (!e.g || e.d < lim) return;
+      const sc = tbScale(e.a);
+      Object.keys(e.g).forEach(g => { if (!(e.g[g] > 0)) return; if (sc === 'u') r = Math.max(r, TB_UI.indexOf(g)); else if (sc) b = Math.max(b, FB.indexOf(g)); });
+    });
+  } catch (x) { }
+  return { b, r };
+}
+function gradeRange(kind, max, lo, hi) {
+  const L = kind === 'b' ? FB.length : ROUTE.length;
+  const i0 = Math.max(0, Math.min(L - 1, max + lo)), i1 = Math.max(0, Math.min(L - 1, max + hi));
+  if (kind === 'b') return 'Fb ' + FB[i0] + (i1 !== i0 ? '–' + FB[i1] : '');
+  return 'UIAA ' + ROUTE[i0][0] + (i1 !== i0 ? ' bis ' + ROUTE[i1][0] : '') + ' (' + ROUTE[i0][1] + (i1 !== i0 ? '–' + ROUTE[i1][1] : '') + ')';
+}
+/* liefert z. B. „Fb 6B–6C“ für eine Übung – oder '' wenn kein Kletterbezug */
+function gradeHint(a, text) {
+  const t = String(text || '');
+  const climb = /Boulder|bouldern|Route|Seilklett|Seillänge|Vorstieg|Toprope|Linkup|an der Wand|Kletter|klettern/.test(t);
+  if (!climb) return '';
+  let rg = null;
+  let m = t.match(/(\d+)\s*[–-]\s*(\d+)\s*Grade?\s*unter/);
+  if (m) rg = [-(+m[2]), -(+m[1])];
+  else if ((m = t.match(/(\d+)\s*Grade?\s*unter/))) rg = [-(+m[1]) - 1, -(+m[1])];
+  else if (/%\s*unter (dem )?Maximum/.test(t)) rg = [-5, -3];
+  else if (/nahe (am |dem )?Maximum|am Maximum|Limit/.test(t)) rg = [-1, 0];
+  else if (/unterhalb des Maximums|unter (dem )?Maximum/.test(t)) rg = [-3, -1];
+  else if (/Projekt|Rotpunkt/.test(t)) rg = [0, 1];
+  else if (/[Oo]nsight|Flash/.test(t)) rg = [-3, -2];
+  else if (/[Ll]eicht/.test(t)) rg = [-6, -4];
+  if (!rg) return '';
+  const M = tbCurMax(a);
+  const isB = /Boulder|bouldern|Systemboard/.test(t), isR = /Route|Seilklett|Seillänge|Vorstieg|Toprope|\bLead\b/.test(t);
+  const out = [];
+  if ((isB || !isR) && M.b >= 0) out.push(gradeRange('b', M.b, rg[0], rg[1]));
+  if ((isR || !isB) && M.r >= 0) out.push(gradeRange('r', M.r, rg[0], rg[1]));
+  return out.join(' · ');
+}
+function gradeChip(a, it, E) {
+  const g = gradeHint(a, (E.n || '') + ' ' + (it.dose || '') + ' ' + (E.d || ''));
+  return g ? '<span class="grch" title="Abgeleitet aus deinem aktuellen Leistungsstand im Profil">' + esc(g) + '</span>' : '';
+}
+
+/* ---------- Übungskatalog aus allen Einheitentypen ---------- */
+let OWN_CAT = null, OWN_CAT_KEY = '';
+function ownCatalog(a) {
+  const p = a.profile; const key = a.id + '|' + JSON.stringify(p).length + '|' + (a.plan ? a.plan.start : '');
+  if (OWN_CAT && OWN_CAT_KEY === key) return OWN_CAT;
+  let plan = a.plan;
+  if (!plan) { try { plan = generatePlan(p); } catch (e) { plan = null; } }
+  const groups = new Map(), seen = new Set(), tpls = [];
+  const grp = (pt, type) => {
+    if (/Aufwärm|Aktivier|Einklettern|Vorbereit/i.test(pt)) return 'Aufwärmen & Aktivierung';
+    if (/Ausklang|Cool|Prävention|Prehab|Dehn|Mobil|Beweglich|Antagonist/i.test(pt)) return 'Ausgleich, Prävention & Beweglichkeit';
+    const c = TYPES[type].cat;
+    return c === 'test' ? 'Leistungstests' : c === 'regen' ? 'Regeneration' : (CAT_LABEL[c] || 'Weitere Übungen');
+  };
+  if (plan) {
+    const envs = [null, 'hangboard', 'home'];
+    Object.keys(TYPES).filter(k => !['fixed', 'extra'].includes(k)).forEach(type => {
+      envs.forEach(env => {
+        let b; try { b = buildSession({ id: 'cat', type, day: 0, week: Math.min(1, plan.weeks.length - 1), dur: TYPES[type].ideal, factor: 1, home: env === 'home', env }, plan, p); } catch (e) { return; }
+        if (!env) tpls.push({ type, n: TYPES[type].name, parts: b.parts, rpe: b.rpe });
+        b.parts.forEach(pt => pt.items.forEach(it => {
+          if (it.note || !it.ex || seen.has(it.ex)) return; seen.add(it.ex);
+          const g = grp(pt.t, type); if (!groups.has(g)) groups.set(g, []);
+          groups.get(g).push({ ex: it.ex, dose: it.dose || '', timer: it.timer || null, sub: it.sub || null, src: type });
+        }));
+      });
+    });
+  }
+  // Übungen aus dem Katalog, die in keiner Einheit vorkommen
+  Object.keys(EX).forEach(k => { if (!seen.has(k) && !/^t_|_info$/.test(k)) { if (!groups.has('Weitere Übungen')) groups.set('Weitere Übungen', []); groups.get('Weitere Übungen').push({ ex: k, dose: '', timer: null, sub: null, src: null }); } });
+  const order = ['Aufwärmen & Aktivierung', 'Fingerkraft & Limit', 'Power', 'Kraftausdauer', 'Ausdauer', 'Technik', 'Athletik', 'Athletik & Prävention', 'Ausgleich, Prävention & Beweglichkeit', 'Leistungstests', 'Regeneration', 'Weitere Übungen'];
+  const rk = g => { const i = order.indexOf(g); return i < 0 ? (g === 'Weitere Übungen' ? 999 : 50) : i; };
+  const list = [...groups.entries()].sort((x, y) => rk(x[0]) - rk(y[0]));
+  OWN_CAT = { groups: list, tpls }; OWN_CAT_KEY = key;
+  return OWN_CAT;
+}
+function ownItemMin(it) {
+  if (!it.timer) return 3;
+  try { const ph = timerPhases(it.timer, ''); const s = ph.reduce((x, q) => x + (q.sec || 0) + (q.kind === 'manual' ? 30 : 0), 0); return Math.max(1, Math.round(s / 60)); } catch (e) { return 3; }
+}
+function ownMin(o) {
+  const tp = o.items.filter(it => it.tp), rest = o.items.filter(it => !it.tp);
+  const base = tp.length && o.tplMin && o.tplN ? o.tplMin * tp.length / o.tplN : tp.reduce((x, it) => x + ownItemMin(it), 0);
+  return Math.round(base + rest.reduce((x, it) => x + ownItemMin(it), 0));
+}
+
+/* ---------- Dialog: Einheit planen ---------- */
+let OWN_F = null;
+function ownDlg(o, date) {
+  const a = S.athletes[S.cur];
+  OWN_F = o ? JSON.parse(JSON.stringify(o)) : { id: null, d: date || tbToday(), title: '', tpl: '', items: [], chk: {} };
+  OWN_F.q = ''; OWN_F.openG = OWN_F.openG || '';
+  ownDraw();
+}
+function ownRead() {
+  const d = document.getElementById('tbdlg'); if (!d || !OWN_F) return;
+  d.querySelectorAll('[data-of]').forEach(el => { OWN_F[el.dataset.of] = el.value; });
+  d.querySelectorAll('[data-odose]').forEach(el => { const it = OWN_F.items[+el.dataset.odose]; if (it) it.dose = el.value; });
+}
+function ownDraw() {
+  const F = OWN_F, a = S.athletes[S.cur]; const C = ownCatalog(a);
+  let h = '<h3 class="sub" style="margin-top:0;font-size:20px">' + (F.id ? 'Eigene Einheit bearbeiten' : 'Eigene Einheit planen') + '</h3><p class="help" style="margin-top:-4px">Stell dir deine Einheit aus dem Übungskatalog zusammen. Danach findest du sie unter „Heute“ mit Ablauf und Timer – und trägst sie nach dem Training mit einem Tipp ins Logbuch ein.</p>';
+  h += '<div class="grid"><label class="field"><span>Titel</span><input data-of="title" maxlength="60" value="' + esc(F.title) + '" placeholder="z. B. Bouldern + Hangboard"></label><label class="field"><span>Datum</span><input type="date" data-of="d" value="' + esc(F.d) + '"></label></div>';
+  if (C.tpls.length) h += '<label class="field" style="margin-top:12px"><span>Komplette Einheit als Vorlage übernehmen <em>(optional)</em></span><select data-a="owntpl"><option value="">– Vorlage wählen –</option>' + C.tpls.map(t => '<option value="' + t.type + '"' + (F.tpl === t.type ? ' selected' : '') + '>' + esc(t.n) + '</option>').join('') + '</select></label>';
+  // gewählte Übungen
+  h += '<h3 class="sub">Deine Einheit' + (F.items.length ? ' <span class="k">' + F.items.length + ' Übungen · ca. ' + ownMin(F) + ' min</span>' : '') + '</h3>';
+  if (!F.items.length) h += '<div class="panel" style="margin:0">Noch keine Übungen. Wähle unten aus dem Katalog oder nimm oben eine Vorlage.</div>';
+  else h += '<ol class="ownsel">' + F.items.map((it, i) => {
+    const E = EX[it.ex] || { n: it.ex, d: '' };
+    return '<li><div class="ownrow"><b>' + esc(E.n) + '</b>' + gradeChip(a, it, E) + '<span class="ownbtns"><button type="button" class="icob" data-a="ownmv" data-i="' + i + '" data-v="-1" aria-label="nach oben"' + (i ? '' : ' disabled') + '>↑</button><button type="button" class="icob" data-a="ownmv" data-i="' + i + '" data-v="1" aria-label="nach unten"' + (i < F.items.length - 1 ? '' : ' disabled') + '>↓</button><button type="button" class="icob del" data-a="ownrm" data-i="' + i + '" aria-label="entfernen">✕</button></span></div><input data-odose="' + i + '" value="' + esc(it.dose || '') + '" placeholder="Umfang, z. B. 3 × 8" aria-label="Umfang ' + esc(E.n) + '">' + (it.timer ? '<span class="help">Timer: ' + esc(timerSummary(it.timer)) + '</span>' : '') + '</li>';
+  }).join('') + '</ol>';
+  // Katalog
+  h += '<h3 class="sub">Übungskatalog</h3><input class="owns" data-of="q" value="' + esc(F.q || '') + '" placeholder="Übung suchen, z. B. Hangboard, Boulder, Rumpf" aria-label="Übung suchen">';
+  const q = (F.q || '').trim().toLowerCase();
+  const chosen = new Set(F.items.map(i => i.ex));
+  h += '<div class="owncat">' + C.groups.map(([g, list]) => {
+    const L = list.filter(it => { if (!q) return true; const E = EX[it.ex] || { n: it.ex, d: '' }; return (E.n + ' ' + E.d + ' ' + it.dose + ' ' + g).toLowerCase().includes(q); });
+    if (!L.length) return '';
+    return '<details' + (q || F.openG === g ? ' open' : '') + ' data-og="' + esc(g) + '"><summary>' + esc(g) + ' <span class="k">' + L.length + '</span></summary><ul>' + L.map(it => {
+      const E = EX[it.ex] || { n: it.ex, d: '' }; const on = chosen.has(it.ex);
+      return '<li><div class="ownrow"><b>' + esc(E.n) + '</b>' + gradeChip(a, it, E) + '<button type="button" class="btn sm' + (on ? ' ghost' : '') + '" data-a="ownadd" data-ex="' + esc(it.ex) + '">' + (on ? '+ noch mal' : '+ Hinzufügen') + '</button></div>' + (it.dose || it.timer ? '<span class="dose">' + esc(it.dose || '') + (it.timer ? (it.dose ? ' · ' : '') + 'Timer ' + esc(timerSummary(it.timer)) : '') + '</span>' : '') + '<p class="exd">' + esc(E.d) + '</p></li>';
+    }).join('') + '</ul></details>';
+  }).join('') + '</div>';
+  h += '<div class="rowbtn" style="justify-content:space-between;margin:16px 0 0;position:sticky;bottom:-1px;background:var(--paper);padding:10px 0">' + (F.id ? '<button class="btn ghost del" data-a="owndel">Löschen</button>' : '<span></span>') + '<span style="display:flex;gap:8px"><button class="btn ghost" data-a="dlgclose">Abbrechen</button><button class="btn" data-a="ownsave"' + (F.items.length ? '' : ' disabled') + '>Einheit speichern</button></span></div>';
+  const d = document.getElementById('tbdlg'); const y = d && !d.hidden ? d.querySelector('.modal-in').scrollTop : 0;
+  tbDlg(h); document.querySelector('#tbdlg .modal-in').scrollTop = y;
+}
+function ownFindCat(a, ex) { for (const [, L] of ownCatalog(a).groups) { const f = L.find(x => x.ex === ex); if (f) return f; } return { ex, dose: '', timer: null, sub: null, src: null }; }
+function ownSave() {
+  ownRead(); const F = OWN_F, a = S.athletes[S.cur]; if (!F.items.length || !F.d) return;
+  a.own = a.own || [];
+  const o = { id: F.id || uid(), d: F.d, title: (F.title || '').trim() || (F.tpl ? TYPES[F.tpl].name : 'Eigene Einheit'), tpl: F.tpl || '', items: F.items.map(it => ({ ex: it.ex, dose: it.dose || '', timer: it.timer || null, sub: it.sub || null, src: it.src || null, tp: it.tp || 0 })), tplMin: F.tplMin || 0, tplN: F.tplN || 0, chk: F.chk || {}, done: F.done || null, t: tbNow() };
+  const i = a.own.findIndex(x => x.id === o.id); if (i >= 0) a.own[i] = o; else a.own.push(o);
+  OPEN_FLOW.add('own:' + o.id);
+  tbClose(); markDirty(); const y = window.scrollY; render(); window.scrollTo(0, y);
+  toast(o.d === tbToday() ? 'Einheit geplant – du findest sie unter „Heute“.' : 'Einheit für den ' + tbDE(o.d) + ' geplant.', 3200);
+}
+function ownList(a) { return (a.own || []).filter(o => !o.del); }
+
+/* ---------- Karte unter „Heute“ ---------- */
+function ownCard(o, a) {
+  const sid = 'own:' + o.id; const chk = o.chk || {}; let tot = 0, got = 0;
+  const lis = o.items.map((it, ii) => {
+    const E = EX[it.ex] || { n: it.ex, d: '' }; const key = ii + '.' + it.ex; tot++; if (chk[key]) got++;
+    let tb = '';
+    if (it.timer) { const rk = sid + '|' + key; TIMER_REG[rk] = { name: E.n, dose: it.dose, spec: it.timer, sid, key }; tb = '<button class="tbtn" data-a="timer" data-k="' + esc(rk) + '" aria-label="Timer für ' + esc(E.n) + ' öffnen"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l3 2M9 2h6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>' + esc(timerSummary(it.timer)) + '</button>'; }
+    const sub = it.sub ? '<ol class="subex">' + it.sub.map(x => { const S2 = EX[x] || { n: x, d: '' }; return '<li><b>' + esc(S2.n) + '</b> – ' + esc(S2.d) + '</li>'; }).join('') + '</ol>' : '';
+    return '<li class="ex' + (chk[key] ? ' ok' : '') + '"><label class="ck"><input type="checkbox" data-chk="' + esc(sid + '|' + key) + '"' + (chk[key] ? ' checked' : '') + '><span class="sr">' + esc(E.n) + ' erledigt</span></label><div class="exb"><div class="exh"><span class="exn">' + esc(E.n) + '</span>' + (it.dose ? '<span class="dose">' + esc(it.dose) + '</span>' : '') + gradeChip(a, it, E) + tb + '</div><p class="exd">' + esc(E.d) + '</p>' + sub + '</div></li>';
+  }).join('');
+  const done = o.done && tbFindEntry(a, o.done);
+  let h = '<article class="sess c-gold' + (done ? ' st-done' : '') + '" id="s-' + esc(sid) + '"><div class="sh"><span class="st">' + esc(o.title) + '</span><span class="mt">eigene Einheit · ca. ' + ownMin(o) + ' min</span>' + (done ? '<span class="tag">eingetragen</span>' : '') + '</div>';
+  if (!done) h += '<div class="tmgo"><button class="btn" data-a="tmstart" data-sid="' + esc(sid) + '">▶ Training starten</button><span>Vollbild mit Timer, Schritt für Schritt</span></div>';
+  h += '<details class="flow" data-flow="' + esc(sid) + '"' + (OPEN_FLOW.has(sid) && !done ? ' open' : '') + '><summary>Ablauf & Übungen <span class="prog' + (got === tot ? ' full' : '') + '">' + got + '/' + tot + ' erledigt</span></summary><div class="parts"><section class="part"><ul class="exl">' + lis + '</ul></section></div></details>';
+  h += '<div class="fb"><div class="r1">' + (done ? '<button class="linkbtn" data-a="logedit" data-id="' + esc(o.done) + '">Eintrag ansehen</button>' : '<button class="tgl done" data-a="owndone" data-id="' + esc(o.id) + '">Durchgeführt – eintragen</button>') + '<button class="linkbtn" data-a="ownedit" data-id="' + esc(o.id) + '">bearbeiten</button></div></div></article>';
+  return h;
+}
+function ownDone(a, o) {
+  const src = o.tpl || (o.items.find(it => it.src && !/^(prehab_mob|mobil)$/.test(it.src)) || {}).src;
+  let core = {};
+  try { if (src) core = tbMap({ type: src, dur: ownMin(o) }, a.profile) || {}; } catch (e) { core = {}; }
+  tbEntryForm(null, o.d);
+  Object.assign(TB_F, { m: ownMin(o), note: o.title, own: o.id }, core.b ? { b: core.b, a: core.a, u: core.u || TB_DEFU[core.a], sp: core.sp || '', fk: core.fk || [] } : {});
+  if (src && TYPES[src]) TB_F.planRpe = TYPES[src].rpe;
+  tbDrawForm();
+}
+
+/* ---------- Ereignisse ---------- */
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-a]'); if (!el) return; const A = el.dataset.a; const a = S.athletes[S.cur];
+  if (!/^own/.test(A)) return;
+  e.stopImmediatePropagation();
+  if (A === 'ownnew') ownDlg(null, el.dataset.d);
+  else if (A === 'ownedit') { const o = ownList(a).find(x => x.id === el.dataset.id); if (o) ownDlg(o); }
+  else if (A === 'ownadd') { ownRead(); const c = ownFindCat(a, el.dataset.ex); OWN_F.items.push(JSON.parse(JSON.stringify(c))); const g = el.closest('[data-og]'); if (g) OWN_F.openG = g.dataset.og; ownDraw(); toast('„' + esc((EX[c.ex] || { n: c.ex }).n) + '“ hinzugefügt.', 1400); }
+  else if (A === 'ownrm') { ownRead(); OWN_F.items.splice(+el.dataset.i, 1); ownDraw(); }
+  else if (A === 'ownmv') { ownRead(); const i = +el.dataset.i, j = i + +el.dataset.v; const L = OWN_F.items; if (j >= 0 && j < L.length) { [L[i], L[j]] = [L[j], L[i]]; } ownDraw(); }
+  else if (A === 'ownsave') ownSave();
+  else if (A === 'owndel') { const id = OWN_F && OWN_F.id; const o = (a.own || []).find(x => x.id === id); if (o) { o.del = true; o.t = tbNow(); } tbClose(); markDirty(); render(); toast('Eigene Einheit gelöscht.'); }
+  else if (A === 'owndone') { const o = ownList(a).find(x => x.id === el.dataset.id); if (o) ownDone(a, o); }
+}, true);
+document.addEventListener('change', e => {
+  const el = e.target;
+  if (el.dataset && el.dataset.a === 'owntpl' && OWN_F) {
+    ownRead(); const a = S.athletes[S.cur]; const t = ownCatalog(a).tpls.find(x => x.type === el.value);
+    if (t) { OWN_F.tpl = t.type; if (!OWN_F.title) OWN_F.title = t.n; OWN_F.items = []; t.parts.forEach(pt => pt.items.forEach(it => { if (!it.note && it.ex) OWN_F.items.push({ ex: it.ex, dose: it.dose || '', timer: it.timer || null, sub: it.sub || null, src: t.type, tp: 1 }); })); OWN_F.tplMin = t.parts.reduce((x, pt) => x + (pt.min || 0), 0); OWN_F.tplN = OWN_F.items.length; }
+    else OWN_F.tpl = '';
+    ownDraw();
+  }
+}, true);
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.classList && el.classList.contains('owns') && OWN_F) {
+    const pos = el.selectionStart; ownRead(); ownDraw();
+    const n = document.querySelector('#tbdlg .owns'); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (x) { } }
+  }
+}, true);
+
+/* ================= Trainingsmodus, Boulder zählen, Höchstgrad, Kalender, Sicherung, Drive-Freigabe ================= */
+
+/* ---------- gemeinsame Helfer ---------- */
+function psLS(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
+function psSay(txt) {
+  if (!psLS('tb_voice') || !('speechSynthesis' in window)) return;
+  try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(txt); u.lang = 'de-DE'; u.rate = 1.02; speechSynthesis.speak(u); } catch (e) { }
+}
+let PS_WAKE = null;
+async function psWake(on) {
+  try { if (on && 'wakeLock' in navigator && !PS_WAKE) { PS_WAKE = await navigator.wakeLock.request('screen'); PS_WAKE.addEventListener('release', () => { PS_WAKE = null; }); } if (!on && PS_WAKE) { await PS_WAKE.release(); PS_WAKE = null; } } catch (e) { PS_WAKE = null; }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && (TMO || QB_OPEN)) psWake(true); });
+function psLayer(id) {
+  let el = document.getElementById(id);
+  if (!el) { el = document.createElement('div'); el.id = id; el.className = 'psl'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); document.body.appendChild(el); }
+  return el;
+}
+function psHide(id) { const el = document.getElementById(id); if (el) el.hidden = true; if (!TMO && !QB_OPEN) { document.body.style.overflow = ''; psWake(false); } }
+
+/* ---------- 4/5 · Trainingsmodus im Vollbild ---------- */
+let TMO = null; // { sid, own, title, items:[{key,name,dose,desc,grade,rk}], i, end, rpe, pain, tgt }
+function tmItems(a, sid) {
+  if (String(sid).startsWith('own:')) {
+    const o = ownList(a).find(x => 'own:' + x.id === sid); if (!o) return null;
+    const items = o.items.map((it, ii) => { const E = EX[it.ex] || { n: it.ex, d: '' }; const key = ii + '.' + it.ex; const rk = sid + '|' + key; if (it.timer) TIMER_REG[rk] = { name: E.n, dose: it.dose, spec: it.timer, sid, key }; return { key, part: '', name: E.n, dose: it.dose || '', desc: E.d || '', grade: gradeHint(a, E.n + ' ' + (it.dose || '') + ' ' + E.d), rk: it.timer ? rk : null, timer: it.timer }; });
+    return { sid, own: o.id, title: o.title, tgt: (o.tpl && TYPES[o.tpl] ? TYPES[o.tpl].rpe : 7), items };
+  }
+  const s = tbRS(a).sessions.find(x => x.id === sid); if (!s) return null;
+  const b = buildSession(s, a.plan, a.profile); const items = [];
+  b.parts.forEach((pt, pi) => pt.items.forEach((it, ii) => {
+    if (it.note) return; const E = EX[it.ex] || { n: it.ex, d: '' }; const key = pi + '.' + ii + '.' + it.ex; const rk = s.id + '|' + key;
+    if (it.timer) TIMER_REG[rk] = { name: E.n, dose: it.dose, spec: it.timer, sid: s.id, key };
+    items.push({ key, part: pt.t, name: E.n, dose: it.dose || '', desc: E.d || '', grade: gradeHint(a, E.n + ' ' + (it.dose || '') + ' ' + E.d), rk: it.timer ? rk : null, timer: it.timer, sub: it.sub });
+  }));
+  return { sid, own: null, title: s.type === 'fixed' ? 'Fixer Termin' : TYPES[s.type].name, tgt: b.rpe, items };
+}
+function tmChecks(a) { return TMO.own ? ((ownList(a).find(o => o.id === TMO.own) || {}).chk || {}) : ((a.checks || {})[TMO.sid] || {}); }
+function tmStart(sid) {
+  const a = S.athletes[S.cur]; const d = tmItems(a, sid); if (!d || !d.items.length) { toast('Für diese Einheit gibt es keine Übungsliste.'); return; }
+  const C = (String(sid).startsWith('own:') ? ((ownList(a).find(o => 'own:' + o.id === sid) || {}).chk || {}) : ((a.checks || {})[sid] || {}));
+  const first = d.items.findIndex(x => !C[x.key]);
+  TMO = Object.assign(d, { i: first < 0 ? d.items.length - 1 : first, end: first < 0, rpe: 0, pain: 'gruen' });
+  document.body.style.overflow = 'hidden'; psWake(true); tmRender(); tmAnnounce();
+}
+function tmAnnounce() { if (!TMO || TMO.end) return; const it = TMO.items[TMO.i]; psSay((TMO.i === 0 ? 'Los geht\'s. ' : 'Als Nächstes: ') + it.name + (it.dose ? '. ' + it.dose.replace(/×/g, 'mal').replace(/–/g, ' bis ') : '')); }
+function tmRender() {
+  if (!TMO) return; const a = S.athletes[S.cur]; const C = tmChecks(a); const el = psLayer('tmode'); el.hidden = false; el.setAttribute('aria-label', 'Trainingsmodus');
+  const n = TMO.items.length, done = TMO.items.filter(x => C[x.key]).length;
+  let h = '<div class="tm-top"><button class="tm-x" data-a="tmclose" aria-label="Trainingsmodus beenden">✕</button><div class="tm-ttl"><b>' + esc(TMO.title) + '</b><span>' + done + ' von ' + n + ' Übungen erledigt</span></div><button class="tm-snd' + (psLS('tb_voice') ? ' on' : '') + '" data-a="tmvoice" aria-pressed="' + !!psLS('tb_voice') + '" aria-label="Sprachansage">' + (psLS('tb_voice') ? 'Ansage an' : 'Ansage aus') + '</button></div>';
+  h += '<div class="tm-bar" aria-hidden="true">' + TMO.items.map((x, i) => '<i class="' + (C[x.key] ? 'ok' : '') + (i === TMO.i && !TMO.end ? ' cur' : '') + '"></i>').join('') + '</div>';
+  if (!TMO.end) {
+    const it = TMO.items[TMO.i], nx = TMO.items.slice(TMO.i + 1).find(x => !C[x.key]);
+    h += '<div class="tm-main">' + (it.part ? '<p class="tm-part">' + esc(it.part) + ' · Übung ' + (TMO.i + 1) + ' von ' + n + '</p>' : '<p class="tm-part">Übung ' + (TMO.i + 1) + ' von ' + n + '</p>') + '<h2 class="tm-name">' + esc(it.name) + '</h2>' + (it.dose ? '<p class="tm-dose">' + esc(it.dose) + '</p>' : '') + (it.grade ? '<p><span class="grch tm-gr">' + esc(it.grade) + '</span></p>' : '') + '<p class="tm-desc">' + esc(it.desc) + '</p>' + (it.sub ? '<ol class="tm-sub">' + it.sub.map(x => '<li>' + esc((EX[x] || { n: x }).n) + '</li>').join('') + '</ol>' : '') + '</div>';
+    h += '<div class="tm-act">' + (it.rk ? '<button class="btn tm-big tm-timer" data-a="timer" data-k="' + esc(it.rk) + '">Timer starten · ' + esc(timerSummary(it.timer)) + '</button>' : '') + '<div class="tm-row"><button class="btn ghost" data-a="tmprev"' + (TMO.i ? '' : ' disabled') + '>Zurück</button><button class="btn tm-big' + (it.rk ? ' ghost' : '') + '" data-a="tmnext">' + (C[it.key] ? 'Weiter' : 'Erledigt · weiter') + '</button></div>' + (nx ? '<p class="tm-next">Danach: <b>' + esc(nx.name) + '</b></p>' : '<p class="tm-next">Das ist die letzte offene Übung.</p>') + '</div>';
+  } else {
+    h += '<div class="tm-main tm-end"><h2 class="tm-name">Geschafft!</h2><p class="tm-desc">Wie anstrengend war die Einheit insgesamt? Dein Ziel war RPE ' + TMO.tgt + '.</p><div class="rpe tm-rpe" role="group" aria-label="Anstrengung 1 bis 10">' + [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(k => '<button data-a="tmrpe" data-v="' + k + '" aria-pressed="' + (TMO.rpe === k) + '" class="' + (k === TMO.tgt ? 'tgt' : '') + '">' + k + '</button>').join('') + '</div><p class="tm-desc" style="margin-top:18px">Und wie geht es Fingern und Gelenken?</p><div class="amp tm-amp" role="group" aria-label="Schmerz-Ampel">' + [['gruen', 'Grün', '#2E8B57'], ['gelb', 'Gelb', '#FF7A1A'], ['rot', 'Rot', '#DB2E5B']].map(x => '<button data-a="tmpain" data-v="' + x[0] + '" aria-pressed="' + (TMO.pain === x[0]) + '"><i style="background:' + x[2] + '"></i>' + x[1] + '</button>').join('') + '</div></div>';
+    h += '<div class="tm-act"><button class="btn tm-big" data-a="tmsave"' + (TMO.rpe ? '' : ' disabled') + '>Einheit eintragen</button><div class="tm-row"><button class="btn ghost" data-a="tmback">Zurück zu den Übungen</button></div></div>';
+  }
+  el.innerHTML = '<div class="tm-in">' + h + '</div>';
+}
+function tmSetChk(val) { const it = TMO.items[TMO.i]; chkStore(S.athletes[S.cur], TMO.sid)[it.key] = val; OPEN_FLOW.add(TMO.sid); markDirty(); }
+function tmGo(dir) {
+  const a = S.athletes[S.cur]; const C = tmChecks(a);
+  if (dir > 0) {
+    if (!C[TMO.items[TMO.i].key]) tmSetChk(true);
+    const C2 = tmChecks(a); const nxt = TMO.items.findIndex((x, i) => i > TMO.i && !C2[x.key]); const any = TMO.items.findIndex(x => !C2[x.key]);
+    if (nxt >= 0) TMO.i = nxt; else if (any >= 0) TMO.i = any; else { TMO.end = true; psSay('Geschafft. Wie anstrengend war die Einheit?'); }
+  } else TMO.i = Math.max(0, TMO.i - 1);
+  tmRender(); if (!TMO.end) tmAnnounce();
+}
+function tmClose() { TMO = null; psHide('tmode'); const y = window.scrollY; render(); window.scrollTo(0, y); }
+function tmSave() {
+  const a = S.athletes[S.cur]; const T = TMO;
+  if (T.own) { const o = ownList(a).find(x => x.id === T.own); TMO = null; psHide('tmode'); if (o) { ownDone(a, o); Object.assign(TB_F, { rpe: T.rpe, pain: T.pain }); tbDrawForm(); } return; }
+  TMO = null; psHide('tmode');
+  setLog(T.sid, { status: 'done', rpe: T.rpe, pain: T.pain });
+  toast('Eingetragen: RPE ' + T.rpe + ', Ampel ' + { gruen: 'Grün', gelb: 'Gelb', rot: 'Rot' }[T.pain] + '. Ort und Grade ergänzt du unter „Ort, Dauer, Grade ergänzen“.', 4500);
+}
+// nach dem Timer: Übung ist abgehakt → Anzeige im Trainingsmodus aktualisieren
+const psCloseTimer0 = closeTimer;
+closeTimer = function () { psCloseTimer0(); if (TMO) { document.body.style.overflow = 'hidden'; const a = S.athletes[S.cur]; const C = tmChecks(a); if (C[TMO.items[TMO.i].key]) tmGo(1); else tmRender(); } };
+
+/* ---------- 6 · Boulder zählen ---------- */
+let QB_OPEN = false, QB_T = null;
+function qbState() { const q = psLS('tb_quick'); return q && q.aid === S.cur ? q : null; }
+function qbStart() { let q = qbState(); if (!q) { q = { aid: S.cur, start: Date.now(), kind: 'f', g: {}, hist: [] }; psLS('tb_quick', q); } QB_OPEN = true; document.body.style.overflow = 'hidden'; psWake(true); qbRender(); clearInterval(QB_T); QB_T = setInterval(() => { if (QB_OPEN) qbRender(); }, 30000); }
+function qbRender() {
+  const q = qbState(); if (!q) return; const a = S.athletes[S.cur]; const M = tbCurMax(a);
+  const SC = q.kind === 'u' ? TB_UI : FB; const max = q.kind === 'u' ? M.r : M.b;
+  const lo = Math.max(0, (max >= 0 ? max : 6) - 7), hi = Math.min(SC.length - 1, (max >= 0 ? max : 6) + 2);
+  const tot = Object.values(q.g).reduce((x, z) => x + z, 0); const mins = Math.max(1, Math.round((Date.now() - q.start) / 60000));
+  const el = psLayer('tquick'); el.hidden = false; el.setAttribute('aria-label', 'Boulder zählen');
+  let h = '<div class="tm-top"><button class="tm-x" data-a="qbhide" aria-label="Schließen, Zählung läuft weiter">✕</button><div class="tm-ttl"><b>' + (q.kind === 'u' ? 'Routen zählen' : 'Boulder zählen') + '</b><span>' + tot + ' geschafft · seit ' + tbDur(mins) + ' h</span></div><button class="tm-snd" data-a="qbkind">' + (q.kind === 'u' ? 'Boulder' : 'Routen') + '</button></div>';
+  h += '<p class="tm-desc" style="margin:4px 0 14px">Tippe nach jedem geschafften ' + (q.kind === 'u' ? 'Durchstieg' : 'Boulder') + ' auf seinen Grad. Dein aktueller Höchstgrad ist markiert.</p><div class="qb-grid">';
+  for (let i = hi; i >= lo; i--) { const g = SC[i]; const c = q.g[g] || 0; h += '<button class="qb-b' + (i === max ? ' mx' : '') + (c ? ' has' : '') + '" data-a="qbadd" data-v="' + esc(g) + '"><span class="g">' + (q.kind === 'u' ? '' : 'Fb ') + esc(g) + '</span><span class="c">' + (c ? c + '×' : '+') + '</span></button>'; }
+  h += '</div><div class="tm-act"><div class="tm-row"><button class="btn ghost" data-a="qbundo"' + (q.hist.length ? '' : ' disabled') + '>Rückgängig</button><button class="btn tm-big" data-a="qbdone"' + (tot ? '' : ' disabled') + '>Fertig · eintragen</button></div><button class="linkbtn" data-a="qbcancel" style="margin-top:8px">Zählung verwerfen</button></div>';
+  el.innerHTML = '<div class="tm-in">' + h + '</div>';
+}
+function qbHide() { QB_OPEN = false; clearInterval(QB_T); psHide('tquick'); const y = window.scrollY; render(); window.scrollTo(0, y); }
+function qbDone() {
+  const q = qbState(); if (!q) return; const a = S.athletes[S.cur];
+  const mins = Math.max(5, Math.round((Date.now() - q.start) / 60000)); const disc = q.kind === 'u' ? 'Seilklettern' : 'Bouldern';
+  psLS('tb_quick', null); QB_OPEN = false; clearInterval(QB_T); psHide('tquick');
+  tbEntryForm(null, tbToday());
+  Object.assign(TB_F, { b: 'kl', a: disc, u: TB_DEFU[disc], m: mins, g: q.g });
+  tbDrawForm();
+}
+
+/* ---------- 7 · neuen Höchstgrad erkennen ---------- */
+function psCheckMax(a) {
+  const p = a.profile || {}; if (!p) return;
+  const M = tbCurMax(a); const pb = p.boulderMax != null && p.boulderMax !== '' ? +p.boulderMax : -1, pr = p.routeMax != null && p.routeMax !== '' ? +p.routeMax : -1;
+  a.maxAsked = a.maxAsked || {};
+  let txt = '', upd = {};
+  if (M.b > pb && M.b !== a.maxAsked.b) { txt = 'Du hast Fb ' + FB[M.b] + ' eingetragen' + (pb >= 0 ? ' – im Profil steht bisher Fb ' + FB[pb] : '') + '.'; upd.boulderMax = M.b; }
+  if (M.r > pr && M.r !== a.maxAsked.r) { txt += (txt ? ' Und eine Route im ' : 'Du hast eine Route im ') + 'Grad ' + ROUTE[M.r][0] + ' (' + ROUTE[M.r][1] + ') geschafft' + (pr >= 0 ? ' – bisher ' + ROUTE[pr][0] : '') + '.'; upd.routeMax = M.r; }
+  if (!txt) return;
+  TB_ASK = () => {
+    Object.assign(a.profile, upd); a.planT = a.planT || tbNow(); OWN_CAT = null; markDirty(); const y = window.scrollY; render(); window.scrollTo(0, y); toast('Profil aktualisiert.');
+  };
+  tbDlg('<h3 class="sub" style="margin-top:0;font-size:20px">Neuer Höchstgrad – stark!</h3><p>' + esc(txt) + ' Soll ich ihn ins Profil übernehmen? Dann passen die Grade bei den Übungen wieder zu deinem Stand.</p><div class="rowbtn" style="justify-content:flex-end;margin:0"><button class="btn ghost" data-a="dlgclose">Nein, danke</button><button class="btn" data-a="askyes">Ins Profil übernehmen</button></div>');
+  if (upd.boulderMax != null) a.maxAsked.b = upd.boulderMax; if (upd.routeMax != null) a.maxAsked.r = upd.routeMax;
+}
+
+/* ---------- 8 · Plan in den Kalender (.ics) ---------- */
+function icsEsc(s) { return String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+function icsFold(l) { const out = []; let s = l; while (s.length > 74) { out.push(s.slice(0, 74)); s = ' ' + s.slice(74); } out.push(s); return out.join('\r\n'); }
+function icsDate(iso) { return iso.replace(/-/g, ''); }
+function psIcs(a) {
+  const today = tbToday(); const ev = [];
+  const add = (uid, d, sum, desc) => { const nx = isoDate(addDays(new Date(d + 'T12:00:00'), 1)); ev.push(['BEGIN:VEVENT', 'UID:' + uid + '@trainingsbuch', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''), 'DTSTART;VALUE=DATE:' + icsDate(d), 'DTEND;VALUE=DATE:' + icsDate(nx), 'SUMMARY:' + icsEsc(sum), 'DESCRIPTION:' + icsEsc(desc), 'TRANSP:TRANSPARENT', 'END:VEVENT']); };
+  if (a.plan) {
+    const rs = tbRS(a), t = todayIdx(a.plan);
+    rs.sessions.filter(s => s.day >= Math.max(0, t) && !(a.log || {})[s.id] && !s.dropped && !s.altRest && !s.cancelled && s.type !== 'extra').forEach(s => {
+      const d = isoDate(dayDate(a.plan, s.day)); let nm, desc;
+      if (s.type === 'fixed') { nm = (FIXED_TYPES[s.fixed.type] || 'Fixer Termin') + (s.fixed.label ? ': ' + s.fixed.label : ''); desc = 'Fixer Termin aus deinem Trainingsplan.'; }
+      else { const b = buildSession(s, a.plan, a.profile); nm = TYPES[s.type].name; desc = b.sentence + '\n\n' + b.parts.filter(pt => pt.items.some(it => !it.note)).map(pt => pt.t + ':\n' + pt.items.filter(it => !it.note).map(it => { const E = EX[it.ex] || { n: it.ex, d: '' }; const g = gradeHint(a, E.n + ' ' + (it.dose || '') + ' ' + E.d); return '• ' + E.n + (it.dose ? ' – ' + it.dose : '') + (g ? ' (' + g + ')' : ''); }).join('\n')).join('\n\n'); }
+      add(s.id + '-' + a.id, d, 'Training: ' + nm + ' (' + s.dur + ' min)', desc + '\n\nDetails und Timer in der Trainingsbuch-App.');
+    });
+  }
+  ownList(a).filter(o => o.d >= today && !o.done).forEach(o => add('own-' + o.id, o.d, 'Training: ' + o.title + ' (ca. ' + ownMin(o) + ' min)', o.items.map(it => '• ' + ((EX[it.ex] || { n: it.ex }).n) + (it.dose ? ' – ' + it.dose : '')).join('\n')));
+  if (!ev.length) { toast('Keine kommenden Einheiten zum Exportieren.'); return; }
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Trainingsbuch//DE', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + icsEsc('Training ' + (a.profile.name || ''))].concat(...ev, ['END:VCALENDAR']);
+  const blob = new Blob([lines.map(icsFold).join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+  const name = 'Trainingsplan_' + (a.profile.name || 'Profil').replace(/[^\wäöüÄÖÜß-]+/g, '_') + '.ics';
+  if (caps.downloads) { caps.downloads.save({ filename: name, data: blob }).then(() => toast('Kalenderdatei gespeichert – öffne sie, um die Termine zu übernehmen.')).catch(() => { }); return; }
+  toast(browserDownload(name, blob) ? ev.length + ' Termine exportiert – öffne die Datei, um sie in deinen Kalender zu übernehmen.' : 'Export nicht möglich.', 5000);
+}
+
+/* ---------- 9 · Erinnerung an die Datensicherung ---------- */
+function psBackupDone() { psLS('tb_lastbackup', Date.now()); }
+function psBackupBanner(a) {
+  if (typeof gdEnabled === 'function' && GDRIVE_CLIENT_ID && TB_PWA && gdEnabled()) return '';
+  if (!TB_PWA) return '';
+  const n = tbEntries(a).length; if (n < 5) return '';
+  const last = psLS('tb_lastbackup'), snooze = psLS('tb_backupsnooze');
+  const days = last ? Math.floor((Date.now() - last) / 86400000) : null;
+  if (days !== null && days < 30) return ''; if (snooze && Date.now() < snooze) return '';
+  return '<div class="psbanner" role="status"><div><b>' + (days === null ? 'Noch keine Sicherung' : 'Letzte Sicherung vor ' + days + ' Tagen') + '</b><span>Deine Daten liegen nur auf diesem Gerät. Eine Sicherung schützt vor Verlust, z. B. bei Handywechsel.</span></div><div class="rowbtn" style="margin:0"><button class="btn sm" data-a="psbackup">Jetzt sichern</button>' + (GDRIVE_CLIENT_ID ? '<button class="btn sm ghost" data-a="drive">Automatisch in Google Drive</button>' : '') + '<button class="linkbtn" data-a="pssnooze">Später</button></div></div>';
+}
+
+/* ---------- 10 · Freigabe über Google Drive (Athlet:in → Trainer:in) ---------- */
+const GPICKER_KEY = ''; // API-Schlüssel aus dem Google-Cloud-Projekt (Google Picker API), siehe README
+const GP_APP = (GDRIVE_CLIENT_ID || '').split('-')[0];
+const PS = { tc: null, token: null, exp: 0, waiters: [] };
+function psToken() {
+  if (PS.token && Date.now() < PS.exp) return Promise.resolve(PS.token);
+  if (!(window.google && google.accounts && google.accounts.oauth2)) return Promise.reject({ type: 'not_ready' });
+  if (!PS.tc) PS.tc = google.accounts.oauth2.initTokenClient({ client_id: GDRIVE_CLIENT_ID, scope: 'https://www.googleapis.com/auth/drive.file', include_granted_scopes: true,
+    callback: r => { const w = PS.waiters.splice(0); if (r && r.access_token) { PS.token = r.access_token; PS.exp = Date.now() + ((+r.expires_in || 3600) - 60) * 1000; w.forEach(f => f.res(PS.token)); } else w.forEach(f => f.rej(r || {})); },
+    error_callback: e => PS.waiters.splice(0).forEach(f => f.rej(e || {})) });
+  return new Promise((res, rej) => { PS.waiters.push({ res, rej }); PS.tc.requestAccessToken({ prompt: '' }); });
+}
+async function psFetch(url, opt) { opt = opt || {}; opt.headers = Object.assign({ Authorization: 'Bearer ' + PS.token }, opt.headers || {}); const r = await fetch(url, opt); if (r.status === 401) { PS.token = null; throw { type: 'auth' }; } if (!r.ok) throw { type: 'http', status: r.status }; return r; }
+function psShareBody(a) { return JSON.stringify({ format: 'trainingsbuch', version: 2, kind: 'feedback', from: 'athlete', sent: tbNow(), athlete: a }); }
+async function psShareUpload(a) {
+  const nm = 'Trainingsbuch – ' + (a.profile.name || 'Profil') + '.json'; const body = psShareBody(a); const sh = a.share || {};
+  if (sh.fileId) { await psFetch('https://www.googleapis.com/upload/drive/v3/files/' + sh.fileId + '?uploadType=media', { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body }); return sh.fileId; }
+  const b = 'tbb' + Date.now(); const multi = '--' + b + '\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify({ name: nm, mimeType: 'application/json', description: 'Trainingsbuch-Freigabe für Trainer:in' }) + '\r\n--' + b + '\r\nContent-Type: application/json\r\n\r\n' + body + '\r\n--' + b + '--';
+  const r = await psFetch('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id', { method: 'POST', headers: { 'Content-Type': 'multipart/related; boundary=' + b }, body: multi });
+  return (await r.json()).id;
+}
+async function psShareStart() {
+  const a = S.athletes[S.cur]; const inp = document.getElementById('psmail'); const mail = (inp && inp.value || '').trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { toast('Bitte die E-Mail-Adresse deiner Trainerin bzw. deines Trainers eintragen.'); if (inp) inp.focus(); return; }
+  if (!document.getElementById('psok') || !document.getElementById('psok').checked) { toast('Bitte bestätige, dass du deine Trainingsdaten teilen möchtest.'); return; }
+  try {
+    await psToken(); const id = await psShareUpload(a);
+    await psFetch('https://www.googleapis.com/drive/v3/files/' + id + '/permissions?sendNotificationEmail=true&emailMessage=' + encodeURIComponent((a.profile.name || 'Ich') + ' teilt das Trainingsbuch mit dir. Öffne die Trainingsbuch-App im Trainermodus und tippe auf „Aus Google Drive holen“.'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ type: 'user', role: 'reader', emailAddress: mail }) });
+    a.share = { fileId: id, email: mail, t: tbNow(), up: tbNow() }; markDirty(); render(); toast('Freigegeben. ' + esc(mail) + ' bekommt eine E-Mail von Google Drive.', 5000);
+  } catch (e) { toast(e && (e.error === 'access_denied' || e.type === 'popup_closed') ? 'Google-Anmeldung abgebrochen.' : 'Freigabe nicht möglich. Bitte prüfe die Internetverbindung und versuche es erneut.'); }
+}
+let PS_UPT = null;
+function psShareSchedule() {
+  const a = S.athletes[S.cur]; if (!a || !a.share || !a.share.fileId || S.mode === 'trainer') return;
+  clearTimeout(PS_UPT); PS_UPT = setTimeout(async () => { try { if (!(PS.token && Date.now() < PS.exp)) return; await psShareUpload(a); a.share.up = tbNow(); } catch (e) { } }, 4000);
+}
+async function psShareNow() { const a = S.athletes[S.cur]; try { await psToken(); await psShareUpload(a); a.share.up = tbNow(); markDirty(); render(); toast('Freigabe aktualisiert – deine Trainerin bzw. dein Trainer sieht jetzt den neuesten Stand.'); } catch (e) { toast('Aktualisieren nicht möglich. Bitte erneut versuchen.'); } }
+async function psShareStop() {
+  const a = S.athletes[S.cur]; if (!a.share) return;
+  tbAsk('Freigabe beenden?', 'Die Datei in deinem Google Drive wird gelöscht. Deine Trainerin bzw. dein Trainer sieht danach keine neuen Daten mehr.', 'Freigabe beenden', async () => {
+    try { await psToken(); await psFetch('https://www.googleapis.com/drive/v3/files/' + a.share.fileId, { method: 'DELETE' }); } catch (e) { }
+    delete a.share; markDirty(); render(); toast('Freigabe beendet.');
+  });
+}
+function psShareBox(a) {
+  if (!TB_PWA || !GDRIVE_CLIENT_ID) return '';
+  if (S.mode === 'trainer') return '';
+  if (a.share && a.share.fileId) return '<div class="panel" style="margin-top:14px"><h3 class="sub" style="margin-top:0">Über Google Drive geteilt</h3><p class="help" style="margin-top:0">Freigegeben für <b>' + esc(a.share.email) + '</b>. Zuletzt aktualisiert: ' + new Date(a.share.up || a.share.t).toLocaleString('de-DE', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '. Neue Einträge werden automatisch nachgeschoben, solange die App mit Google verbunden ist.</p><div class="rowbtn" style="margin:0"><button class="btn sm" data-a="psshnow">Jetzt aktualisieren</button><button class="btn sm ghost del" data-a="psshstop">Freigabe beenden</button></div></div>';
+  return '<div class="panel" style="margin-top:14px"><h3 class="sub" style="margin-top:0">Automatisch mit Trainer:in teilen</h3><p class="help" style="margin-top:0">Statt Dateien zu verschicken: Die App legt eine Datei in <b>deinem</b> Google Drive an und gibt sie nur für diese eine Person frei. Neue Einträge kommen automatisch dazu. Du kannst die Freigabe jederzeit beenden.</p><label class="field"><span>E-Mail deiner Trainerin / deines Trainers</span><input id="psmail" type="email" autocomplete="email" placeholder="name@beispiel.de"></label><label class="psok"><input type="checkbox" id="psok"> Ich bin einverstanden, dass diese Person mein Profil, meinen Plan, mein Logbuch, Testwerte und Schmerz-Ampel sehen kann. Bei Minderjährigen: Die Erziehungsberechtigten sind einverstanden.</label><div class="rowbtn" style="margin:10px 0 0"><button class="btn" data-a="psshare">Mit Google Drive freigeben</button></div></div>';
+}
+/* Trainerseite: Freigaben mit dem Google Picker auswählen und laden */
+let GP_LOADED = null;
+function gpLoad() { if (GP_LOADED) return GP_LOADED; GP_LOADED = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = 'https://apis.google.com/js/api.js'; sc.onload = () => gapi.load('picker', { callback: res, onerror: rej }); sc.onerror = () => { GP_LOADED = null; rej(); }; document.head.appendChild(sc); }); return GP_LOADED; }
+async function psPick() {
+  if (!GPICKER_KEY) { tbDlg('<h3 class="sub" style="margin-top:0;font-size:20px">Noch einzurichten</h3><p>Für „Aus Google Drive holen“ braucht die App einen API-Schlüssel für die Google Picker API aus deinem Google-Cloud-Projekt. Die Schritte stehen in der README. Bis dahin funktioniert der Austausch über „Rückmeldung einlesen“.</p><div class="rowbtn" style="justify-content:flex-end"><button class="btn" data-a="dlgclose">OK</button></div>'); return; }
+  try {
+    await psToken(); await gpLoad();
+    const view = new google.picker.DocsView(google.picker.ViewId.DOCS).setOwnedByMe(false).setQuery('Trainingsbuch').setMimeTypes('application/json');
+    new google.picker.PickerBuilder().addView(view).enableFeature(google.picker.Feature.MULTISELECT_ENABLED).setOAuthToken(PS.token).setDeveloperKey(GPICKER_KEY).setAppId(GP_APP).setLocale('de').setTitle('Freigaben deiner Athlet:innen auswählen')
+      .setCallback(d => { if (d.action === google.picker.Action.PICKED) { const ids = d.docs.map(x => x.id); const L = new Set(psLS('tb_trshares') || []); ids.forEach(i => L.add(i)); psLS('tb_trshares', [...L]); psPull(); } }).build().setVisible(true);
+  } catch (e) { toast('Google Drive ist gerade nicht erreichbar.'); }
+}
+async function psPull() {
+  const ids = psLS('tb_trshares') || []; if (!ids.length) { psPick(); return; }
+  let ok = 0, gone = [];
+  try { await psToken(); } catch (e) { toast('Google-Anmeldung abgebrochen.'); return; }
+  for (const id of ids) {
+    try { const r = await psFetch('https://www.googleapis.com/drive/v3/files/' + id + '?alt=media'); const j = await r.json(); const inc = j.athlete || j; if (!inc || !inc.profile) continue; if (!inc.id) inc.id = id; S.athletes[inc.id] = tbMerge(S.athletes[inc.id], inc); ok++; }
+    catch (e) { if (e && e.status === 404) gone.push(id); }
+  }
+  if (gone.length) psLS('tb_trshares', ids.filter(i => !gone.includes(i)));
+  lsWrite(); saveCurrent(true); render();
+  toast(ok ? ok + ' Athlet:innen aktualisiert.' + (gone.length ? ' ' + gone.length + ' Freigabe(n) wurden beendet.' : '') : 'Keine Daten gefunden.', 4500);
+}
+function psTrainerBar() {
+  if (!TB_PWA || !GDRIVE_CLIENT_ID) return '';
+  const n = (psLS('tb_trshares') || []).length;
+  return '<div class="rowbtn" style="margin-top:-6px"><button class="btn ghost" data-a="pspull">' + (n ? 'Aus Google Drive aktualisieren (' + n + ')' : 'Aus Google Drive holen') + '</button>' + (n ? '<button class="linkbtn" data-a="pspick">weitere Freigaben hinzufügen</button>' : '') + '</div>';
+}
+
+/* ---------- Ereignisse ---------- */
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-a]'); if (!el) return; const A = el.dataset.a;
+  if (!/^(tm|qb|ps)/.test(A)) return;
+  e.stopImmediatePropagation(); const a = S.athletes[S.cur];
+  if (A === 'tmstart') tmStart(el.dataset.sid);
+  else if (A === 'tmclose') tmClose();
+  else if (A === 'tmnext') tmGo(1);
+  else if (A === 'tmprev') tmGo(-1);
+  else if (A === 'tmvoice') { psLS('tb_voice', psLS('tb_voice') ? null : 1); tmRender(); if (psLS('tb_voice')) tmAnnounce(); }
+  else if (A === 'tmrpe') { TMO.rpe = +el.dataset.v; tmRender(); }
+  else if (A === 'tmpain') { TMO.pain = el.dataset.v; tmRender(); }
+  else if (A === 'tmback') { TMO.end = false; TMO.i = TMO.items.length - 1; tmRender(); }
+  else if (A === 'tmsave') tmSave();
+  else if (A === 'qbstart') qbStart();
+  else if (A === 'qbhide') qbHide();
+  else if (A === 'qbadd') { const q = qbState(); if (!q) return; q.g[el.dataset.v] = (q.g[el.dataset.v] || 0) + 1; q.hist.push(el.dataset.v); psLS('tb_quick', q); if (navigator.vibrate) navigator.vibrate(30); qbRender(); }
+  else if (A === 'qbundo') { const q = qbState(); if (!q || !q.hist.length) return; const g = q.hist.pop(); q.g[g] = Math.max(0, (q.g[g] || 0) - 1); if (!q.g[g]) delete q.g[g]; psLS('tb_quick', q); qbRender(); }
+  else if (A === 'qbkind') { const q = qbState(); if (!q) return; if (Object.keys(q.g).length) { toast('Wechsel erst nach dem Eintragen möglich.'); return; } q.kind = q.kind === 'u' ? 'f' : 'u'; psLS('tb_quick', q); qbRender(); }
+  else if (A === 'qbdone') qbDone();
+  else if (A === 'qbcancel') { psLS('tb_quick', null); qbHide(); toast('Zählung verworfen.'); }
+  else if (A === 'psics') psIcs(a);
+  else if (A === 'psbackup') exportCurrent();
+  else if (A === 'pssnooze') { psLS('tb_backupsnooze', Date.now() + 7 * 86400000); render(); }
+  else if (A === 'psshare') psShareStart();
+  else if (A === 'psshnow') psShareNow();
+  else if (A === 'psshstop') psShareStop();
+  else if (A === 'pspick') psPick();
+  else if (A === 'pspull') psPull();
+}, true);
+
+/* ---------- Verknüpfungen mit dem bestehenden Ablauf ---------- */
+const psSaveForm0 = tbSaveForm;
+tbSaveForm = function () { const r = psSaveForm0.apply(this, arguments); setTimeout(() => { const a = S.athletes[S.cur]; const d = document.getElementById('tbdlg'); if (a && (!d || d.hidden)) psCheckMax(a); }, 450); return r; };
+const psShare0 = tbShare;
+tbShare = async function (k) { const r = await psShare0(k); psBackupDone(); return r; };
+const psSaveCur0 = saveCurrent;
+saveCurrent = function () { const r = psSaveCur0.apply(this, arguments); try { psShareSchedule(); } catch (e) { } return r; };
+
+/* ================= PDF: Profil und/oder Auswertung ================= */
+function rpDialog(kind) {
+  const a = S.athletes[S.cur]; const E = tbEntries(a); const ys = tbYears(a, E); const y0 = S.year || new Date().getFullYear();
+  let el = document.getElementById('rpdlg');
+  if (!el) { el = document.createElement('div'); el.id = 'rpdlg'; el.className = 'modal'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Profil und Auswertung als PDF'); document.body.appendChild(el); }
+  const opt = [['both', 'Profil und Auswertung'], ['profile', 'Nur Profil'], ['stats', 'Nur Auswertung']];
+  el.innerHTML = '<div class="modal-in"><h3 class="sub" style="margin-top:0;font-size:20px">Als PDF exportieren</h3><p class="help" style="margin-top:0">Zum Ausdrucken, Abheften oder Weitergeben – z. B. an deine Trainerin, deinen Trainer oder für ein Kadergespräch.</p>' +
+    '<div class="field"><span>Inhalt</span><div class="chips">' + opt.map(o => '<label class="chip"><input type="radio" name="rpkind" value="' + o[0] + '"' + (o[0] === (kind || 'both') ? ' checked' : '') + '>' + o[1] + '</label>').join('') + '</div></div>' +
+    '<label class="field" style="margin-top:12px"><span>Jahr der Auswertung</span><select id="rpyear">' + ys.slice().sort((x, z) => z - x).map(yy => '<option value="' + yy + '"' + (yy === y0 ? ' selected' : '') + '>' + yy + '</option>').join('') + '</select></label>' +
+    '<label class="switch" style="margin-top:12px"><input type="checkbox" id="rpplan"' + (a.plan ? ' checked' : ' disabled') + '> Plansteuerung und Anpassungen aufnehmen</label>' +
+    '<div id="rpmsg" class="help" style="min-height:1.4em;margin-top:10px"></div><div class="rowbtn" style="margin:6px 0 0"><button class="btn" data-a="rpgo">PDF erstellen</button><button class="btn ghost" data-a="rpclose">Abbrechen</button></div></div>';
+  el.hidden = false; document.body.style.overflow = 'hidden';
+}
+function rpClose() { const el = document.getElementById('rpdlg'); if (el) el.hidden = true; document.body.style.overflow = ''; }
+
+function rpBuild(kind, YR, withPlan) {
+  const a = S.athletes[S.cur], p = a.profile || {};
+  const { jsPDF } = window.jspdf; const doc = new jsPDF({ unit: 'mm', format: 'a4', compress: true });
+  const W = 210, H = 297, M = 16, CW = W - 2 * M, pt = 0.3528, T = pdfText;
+  const C = { pri: [108, 59, 255], ora: [255, 122, 26], mint: [20, 184, 146], pink: [255, 79, 139], red: [219, 46, 91], ink: [27, 19, 64], muted: [94, 87, 132], line: [226, 220, 250], soft: [236, 230, 255], call: [255, 235, 221], cink: [154, 63, 0], sun: [255, 201, 77], white: [255, 255, 255], ok: [46, 139, 87] };
+  const hex = h => { const n = parseInt(String(h).replace('#', ''), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
+  let y = 0, section = '', num = 0;
+  const font = (st, sz, col) => { doc.setFont('helvetica', st || 'normal'); doc.setFontSize(sz); doc.setTextColor(...(col || C.ink)); };
+  const header = () => { try { doc.addImage(LOGO_C, 'PNG', W - M - 10, 8, 10, 10); } catch (e) { } font('bold', 7.5, C.pri); doc.text(T(section.toUpperCase()), M, 14, { charSpace: 0.5 }); font('normal', 7.5, C.muted); doc.text(T((p.name || '') + ' · Stand ' + new Date().toLocaleDateString('de-DE')), M, 18.5); doc.setDrawColor(...C.line); doc.setLineWidth(0.3); doc.line(M, 22, W - M, 22); y = 30; };
+  const newPage = () => { doc.addPage(); header(); };
+  const ensure = h => { if (y + h > H - 18) newPage(); };
+  const para = (txt, o) => { o = o || {}; const sz = o.size || 9.5, lh = sz * pt * 1.38; font(o.style, sz, o.color); doc.splitTextToSize(T(txt), CW - (o.indent || 0)).forEach(l => { ensure(lh); doc.text(l, M + (o.indent || 0), y + sz * pt * 0.9); y += lh; }); y += o.after || 0; };
+  const h2 = title => { num++; ensure(20); y += 3; font('bold', 15, C.ora); doc.text(String(num), M, y + 5.5); const nw = doc.getTextWidth(num + '  '); font('bold', 15, C.pri); doc.text(T(title), M + nw, y + 5.5); y += 11; };
+  const h3 = (title, need) => { ensure(14 + (need || 16)); y += 2; font('bold', 11, C.ink); doc.text(T(title), M, y + 4); y += 8; };
+  const kv = rows => rows.filter(r => r[1] !== '' && r[1] != null).forEach(r => { font('normal', 9.5, C.muted); const lines = doc.splitTextToSize(T(r[1]), CW - 52); const h = Math.max(1, lines.length) * 9.5 * pt * 1.38; ensure(h + 1.5); doc.text(T(r[0]), M, y + 3.2); font('normal', 9.5, C.ink); lines.forEach((l, i) => doc.text(l, M + 52, y + 3.2 + i * 9.5 * pt * 1.38)); y += h + 1.5; doc.setDrawColor(...C.line); doc.line(M, y - 0.6, W - M, y - 0.6); });
+  const table = (head, rows, widths, al) => {
+    if (!rows.length) return; al = al || [];
+    const drawHead = () => { ensure(9); doc.setFillColor(...C.pri); doc.roundedRect(M, y, CW, 7.5, 1.2, 1.2, 'F'); font('bold', 9, C.white); let x = M; head.forEach((hh, i) => { if (al[i] === 'r') doc.text(T(hh), x + widths[i] - 2, y + 5, { align: 'right' }); else doc.text(T(hh), x + 2, y + 5); x += widths[i]; }); y += 7.5; };
+    drawHead();
+    rows.forEach(r => {
+      font('normal', 9, C.ink); const h = Math.max(...r.map((c, i) => doc.splitTextToSize(T(c), widths[i] - 4).length)) * 9 * pt * 1.35 + 3.4;
+      if (y + h > H - 18) { newPage(); drawHead(); }
+      let x = M; r.forEach((c, i) => { font(i === 0 ? 'bold' : 'normal', 9, C.ink); doc.splitTextToSize(T(c), widths[i] - 4).forEach((l, j) => { if (al[i] === 'r') doc.text(l, x + widths[i] - 2, y + 4.4 + j * 9 * pt * 1.35, { align: 'right' }); else doc.text(l, x + 2, y + 4.4 + j * 9 * pt * 1.35); }); x += widths[i]; });
+      y += h; doc.setDrawColor(...C.line); doc.line(M, y, W - M, y);
+    });
+    y += 4;
+  };
+  const barRows = (rows, col, unit) => { // [label, value, text]
+    if (!rows.length) return; const mx = Math.max(1, ...rows.map(r => r[1]));
+    rows.forEach(r => { ensure(7); font('normal', 9, C.ink); doc.text(T(r[0]), M, y + 3.6); doc.setFillColor(...C.soft); doc.roundedRect(M + 48, y + 0.4, 100, 4.4, 1, 1, 'F'); if (r[1] > 0) { doc.setFillColor(...(r[3] || col)); doc.roundedRect(M + 48, y + 0.4, Math.max(1.5, 100 * r[1] / mx), 4.4, 1, 1, 'F'); } font('bold', 9, C.ink); doc.text(T(r[2]), W - M, y + 3.6, { align: 'right' }); y += 6.6; });
+    y += 3;
+  };
+  const tiles = list => { // [[wert, label, zusatz]]
+    const cols = 4, gw = (CW - 3 * 4) / cols, gh = 19;
+    for (let i = 0; i < list.length; i += cols) {
+      ensure(gh + 4);
+      list.slice(i, i + cols).forEach((k, j) => { const x = M + j * (gw + 4); doc.setFillColor(...C.soft); doc.roundedRect(x, y, gw, gh, 2.5, 2.5, 'F'); font('bold', 15, C.ink); doc.text(T(String(k[0])), x + 4, y + 8.5); font('normal', 8, C.muted); doc.text(T(k[1]), x + 4, y + 13.5); if (k[2]) { font('bold', 7.5, k[2].startsWith('+') ? C.ok : k[2].startsWith('-') || k[2].startsWith('−') ? C.red : C.muted); doc.text(T(k[2]), x + 4, y + 17); } });
+      y += gh + 4;
+    }
+    y += 2;
+  };
+
+  /* ---- Titelseite ---- */
+  const title = kind === 'profile' ? 'Profil' : kind === 'stats' ? 'Auswertung ' + YR : 'Profil & Auswertung ' + YR;
+  doc.setFillColor(...C.pri); doc.rect(0, 0, W, 96, 'F');
+  doc.setFillColor(...C.mint); doc.triangle(80, 0, W, 0, W, 22, 'F');
+  doc.setFillColor(...C.sun); doc.triangle(125, 0, W, 0, 172, 30, 'F');
+  doc.setFillColor(...C.ora); doc.triangle(176, 0, W, 0, W, 52, 'F');
+  doc.setFillColor(...C.pink); doc.triangle(196, 0, W, 0, W, 14, 'F');
+  font('bold', 8, C.sun); doc.text('TRAININGSBUCH', M, 48, { charSpace: 0.8 });
+  font('bold', 26, C.white); doc.text(T(title), M, 61);
+  font('bold', 17, C.white); doc.text(T(p.name || ''), M, 71);
+  font('normal', 10, [232, 224, 255]);
+  const sub = [p.group, p.age ? p.age + ' Jahre' : '', (+p.boulderMax >= 0 ? 'Fb ' + FB[p.boulderMax] : ''), (+p.routeMax >= 0 ? 'UIAA ' + ROUTE[p.routeMax][0] : '')].filter(Boolean).join(' · ');
+  if (sub) doc.text(T(sub), M, 79);
+  doc.text(T('Stand: ' + new Date().toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })), M, 86);
+  try { doc.addImage(LOGO_W, 'PNG', W - M - 24, 64, 24, 24); } catch (e) { }
+  y = 108;
+
+  /* ---- Profil ---- */
+  if (kind !== 'stats') {
+    section = 'Profil'; h2('Profil');
+    let perm = null; try { perm = permsOf(p); } catch (e) { }
+    const tryv = f => { try { return f(); } catch (e) { return ''; } };
+    kv([
+      ['Name', p.name], ['Alter / Geschlecht', tryv(() => (p.age ? p.age + ' Jahre' : '') + (p.gender ? ' · ' + ({ w: 'weiblich', m: 'männlich', d: 'divers', k: 'keine Angabe' }[p.gender] || '') : ''))],
+      ['Gruppe', p.group], ['Trainingsetappe', tryv(() => perm ? STAGE_LABEL[perm.st] + ' · ' + LEVEL_LABEL[perm.lvl] : '')],
+      ['Klettererfahrung', tryv(() => p.climbYears ? p.climbYears + ' Jahre · strukturiertes Training: ' + ({ '0': 'noch nie', '<1': 'unter 1 Jahr', '1-3': '1–3 Jahre', '>3': 'über 3 Jahre' }[p.structYears] || '–') : '')],
+      ['Disziplinen', tryv(() => p.disciplines.map(x => DISC.find(z => z[0] === x)[1]).join(', ') + (p.mainDisc ? ' (Haupt: ' + DISC.find(z => z[0] === p.mainDisc)[1] + ')' : ''))],
+      ['Leistungsstand', (+p.boulderMax >= 0 ? 'Bouldern Fb ' + FB[p.boulderMax] : 'Bouldern –') + ' · ' + (+p.routeMax >= 0 ? 'Route UIAA ' + ROUTE[p.routeMax][0] + ' (' + ROUTE[p.routeMax][1] + ')' : 'Route –')],
+      ['Ziel', tryv(() => GOALS.find(g => g[0] === p.goalType)[1] + (p.goalGrade ? ' – ' + p.goalGrade : '') + (p.goalDate ? ' · Höhepunkt ' + p.goalDate.split('-').reverse().join('.') : ''))],
+      ['Hinweise zum Ziel', p.goalText],
+      ['Wochenumfang', tryv(() => p.sessionsPerWeek ? p.sessionsPerWeek + ' Einheiten, max. ' + p.maxWeeklyHours + ' h' : '')],
+      ['Verfügbare Tage', tryv(() => p.days.map((d, i) => d.avail ? WD[i] + ' ' + d.min + ' min' : null).filter(Boolean).join(', '))],
+      ['Fixe Termine', tryv(() => p.fixed.map(f => WD[f.day] + ' ' + FIXED_TYPES[f.type] + (f.label ? ' (' + f.label + ')' : '') + ', ' + f.dur + ' min').join('; '))],
+      ['Ausstattung', tryv(() => p.equipment.map(e2 => (EQUIP.find(x => x[0] === e2) || [0, e2])[1]).join(', '))],
+      ['Beschwerden', tryv(() => (p.complaints.map(c => COMPLAINTS.find(x => x[0] === c)[1]).join(', ') || 'keine') + (p.complaintNote ? ' – ' + p.complaintNote : ''))],
+      ['Andere Sportarten', p.otherSports],
+      ['Trainingsplan', a.plan ? tryv(() => a.plan.weeks.length + ' Wochen ab ' + parseDate(a.plan.start).toLocaleDateString('de-DE') + ' · ' + a.plan.blocks.map(b => b.name).join(' → ')) : 'ohne Plan, nur Logbuch']
+    ]);
+    if (p.ratings && RATINGS.some(([k]) => +p.ratings[k])) {
+      h3('Leistungsprofil (Selbsteinschätzung 1–5)');
+      RATINGS.forEach(([k, l]) => { ensure(7); const v = +p.ratings[k] || 0; font('normal', 9.5, C.ink); doc.text(T(l), M, y + 3.6); doc.setFillColor(...C.soft); doc.roundedRect(M + 55, y, 90, 4.6, 1, 1, 'F'); if (v) { doc.setFillColor(...(v <= 2 ? C.pink : v >= 4 ? C.mint : C.pri)); doc.roundedRect(M + 55, y, 90 * v / 5, 4.6, 1, 1, 'F'); } font('bold', 9.5, C.ink); doc.text(String(v || '–'), M + 149, y + 3.6); y += 6.6; });
+      font('normal', 8, C.muted); ensure(6); doc.text(T('Pink = Schwäche (1–2), Mint = Stärke (4–5)'), M, y + 3); y += 7;
+      if (p.strengthsText) para('Stärken in eigenen Worten: ' + p.strengthsText, { after: 1 });
+      if (p.weaknessesText) para('Schwächen in eigenen Worten: ' + p.weaknessesText, { after: 1 });
+    }
+    const TT = (a.tests || []).filter(t => !t.del);
+    if (TT.length) {
+      h3('Aktuelle Testwerte');
+      table(['Test', 'Aktuell', 'Datum', 'Veränderung'], TB_TESTS.map(([k, lab, unit]) => { const v = TT.filter(t => t.k === k).sort((x, z) => x.d < z.d ? -1 : 1); if (!v.length) return null; const f = +v[0].v, l = +v[v.length - 1].v; const ch = v.length > 1 && f ? (l / f - 1) * 100 : null; return [lab, tbNum(l) + ' ' + unit, tbDE(v[v.length - 1].d), ch == null ? '–' : (ch > 0 ? '+' : '') + tbNum(ch, 0) + ' % seit ' + tbDE(v[0].d)]; }).filter(Boolean), [60, 32, 30, CW - 122]);
+    }
+  }
+
+  /* ---- Auswertung ---- */
+  if (kind !== 'profile') {
+    section = 'Auswertung ' + YR; if (kind === 'both') newPage();
+    const E = tbEntries(a); const L = E.filter(e => e.d.startsWith(YR + '')); const S1 = tbStats(L, a.status, YR);
+    const cut = YR === new Date().getFullYear() ? tbToday().slice(5) : '12-31';
+    const P = tbStats(E.filter(e => e.d.startsWith((YR - 1) + '') && e.d.slice(5) <= cut), {}, y - 1); const hp = P.n > 0 && S1.n > 0;
+    const dl = (x, z) => { if (!hp || !z) return ''; const pc = Math.round((x / z - 1) * 100); return (pc > 0 ? '+' : pc < 0 ? '-' : '±') + Math.abs(pc) + ' % ggü. ' + (YR - 1); };
+    const wk = tbWeeks(YR), ex = tbFrac(YR) > 0;
+    h2(YR + ': ' + (S1.n ? S1.days.size + ' Trainingstage, ' + tbH(S1.min) + ' Stunden' : 'noch keine Einheiten'));
+    if (hp) para('Vergleich mit ' + (YR - 1) + ' im selben Zeitraum (bis ' + cut.split('-').reverse().join('.') + '.).', { size: 8.5, color: C.muted, after: 2 });
+    tiles([[S1.days.size, 'Trainingstage', dl(S1.days.size, P.days.size)], [S1.n, 'Einheiten', dl(S1.n, P.n)], [tbH(S1.min), 'Stunden', dl(S1.min, P.min)], [ex ? tbNum(S1.min / 60 / wk) : '–', 'Ø Stunden / Woche', ''],
+      [ex ? tbNum(S1.load / wk, 0) : '–', 'Ø Belastung / Woche', S1.rpeN ? 'Ø RPE ' + tbNum(S1.rpeSum / S1.rpeN) : ''], [S1.bo, 'Boulder', dl(S1.bo, P.bo)], [S1.rt, 'Routen / SL', dl(S1.rt, P.rt)], [S1.tf ? 'Fb ' + S1.tf : '–', 'Höchster Boulder', ''],
+      [S1.tu || '–', 'Höchste Route (UIAA)', ''], [S1.streak, 'Längste Serie (Tage)', ''], [S1.st.krank + S1.st.verl, 'Ausfalltage', 'krank ' + S1.st.krank + ' · verletzt ' + S1.st.verl], [S1.pain.gelb + S1.pain.rot, 'Ampel Gelb/Rot', 'Gelb ' + S1.pain.gelb + ' · Rot ' + S1.pain.rot]]);
+    // Zielwerte
+    const G = ((a.goals || {})[YR] || {}), g = G.y || {}, f = tbFrac(YR);
+    const gr = [['tage', 'Trainingstage', S1.days.size, ''], ['einh', 'Einheiten', S1.n, ''], ['std', 'Stunden', S1.min / 60, ' h'], ['rt', 'Routen / SL', S1.rt, ''], ['bo', 'Boulder', S1.bo, '']].filter(r => g[r[0]] > 0)
+      .map(([k, lab, v, u]) => { const t = g[k], soll = t * f, ok = v >= t, d = v - soll, dp = u ? 1 : 0; return [lab, tbNum(t) + u, tbNum(v, dp) + u, f > 0 && f < 1 ? tbNum(soll, 0) + u : '–', ok ? 'erreicht' : f >= 1 ? tbNum(t - v, dp) + u + ' gefehlt' : d >= 0 ? tbNum(d, dp) + u + ' vor dem Soll' : tbNum(-d, dp) + u + ' hinter dem Soll']; });
+    if (g.load > 0) { const v = f > 0 ? S1.load / wk : 0; gr.push(['Ø Belastung / Woche', tbNum(g.load, 0), tbNum(v, 0), '–', v >= g.load ? 'erreicht' : 'darunter']); }
+    [['gu', 'Top UIAA', S1.tu, S1.tuI, TB_UI], ['gf', 'Top Fb', S1.tf, S1.tfI, FB]].forEach(([k, lab, top, ti, SC]) => { if (g[k]) gr.push([lab, g[k], top || '–', '–', ti >= SC.indexOf(g[k]) ? 'erreicht' : 'noch offen']); });
+    if (gr.length) { h3('Zielwerte ' + YR); table(['Ziel', 'Jahresziel', 'Stand', 'Soll heute', 'Status'], gr, [46, 28, 28, 28, CW - 130], ['', 'r', 'r', 'r', '']); }
+    // Stunden pro Monat
+    if (S1.n) {
+      h3('Stunden pro Monat', 56);
+      const ch = 40, bw = CW / 12, mx = Math.max(1, ...S1.mMin, ((G.m || {}).std || 0) * 60);
+      doc.setDrawColor(...C.line); doc.line(M, y + ch, W - M, y + ch);
+      TB_MON.forEach((mn, i) => { let yy = y + ch; TB_BER.forEach(b => { const m = S1.mon[i][b.k] || 0; if (!m) return; const hh = ch * m / mx; doc.setFillColor(...hex(TB_BCOL[b.k])); doc.rect(M + i * bw + bw * .18, yy - hh, bw * .64, hh, 'F'); yy -= hh; }); if (S1.mMin[i]) { font('bold', 7, C.ink); doc.text(tbNum(S1.mMin[i] / 60, 0), M + i * bw + bw / 2, yy - 1.2, { align: 'center' }); } font('normal', 7.5, C.muted); doc.text(T(mn), M + i * bw + bw / 2, y + ch + 4, { align: 'center' }); });
+      if ((G.m || {}).std) { const gy = y + ch - ch * (G.m.std * 60) / mx; doc.setDrawColor(...C.pink); doc.setLineDashPattern([1.2, 1.2], 0); doc.line(M, gy, W - M, gy); doc.setLineDashPattern([], 0); }
+      y += ch + 7; let lx = M; TB_BER.forEach(b => { if (!S1.ber[b.k]) return; doc.setFillColor(...hex(TB_BCOL[b.k])); doc.roundedRect(lx, y, 3, 3, .6, .6, 'F'); font('normal', 8, C.muted); doc.text(T(b.n), lx + 4.5, y + 2.6); lx += doc.getTextWidth(T(b.n)) + 12; }); y += 8;
+      // Belastung pro Woche
+      const n = Math.ceil((tbDaysIn(YR) + tbOff(YR)) / 7), WL = S1.wLoad.slice(0, n); if (WL.some(v => v > 0)) {
+        h3('Belastung pro Woche (Minuten × RPE)', 50); const ch2 = 32, bw2 = CW / n, mx2 = Math.max(1, ...WL); let jumps = 0;
+        doc.setDrawColor(...C.line); doc.line(M, y + ch2, W - M, y + ch2);
+        WL.forEach((v, i) => { if (!v) return; const pr = WL.slice(Math.max(0, i - 4), i).filter(x => x > 0); const av = pr.length ? pr.reduce((x, z) => x + z, 0) / pr.length : 0; const j = av > 0 && v > av * 1.3; if (j) jumps++; doc.setFillColor(...(j ? C.red : C.pri)); const hh = ch2 * v / mx2; doc.rect(M + i * bw2 + bw2 * .15, y + ch2 - hh, Math.max(.6, bw2 * .7), hh, 'F'); });
+        font('normal', 7, C.muted); [0, Math.floor(n / 4), Math.floor(n / 2), Math.floor(3 * n / 4)].forEach(i => doc.text('KW ' + (i + 1), M + i * bw2, y + ch2 + 4));
+        y += ch2 + 7; para('Rot = über 30 % mehr als der Schnitt der vier Wochen davor' + (jumps ? ' (' + jumps + '× im Jahr).' : ' – kam nicht vor.'), { size: 8.5, color: C.muted, after: 2 });
+      }
+      // Bereiche
+      h3('Bereiche und Disziplinen'); const tot = S1.min || 1; const rows = [];
+      TB_BER.forEach(b => { const B = S1.ber[b.k]; if (!B) return; rows.push([b.n, B.n + '×', tbH(B.m) + ' h', Math.round(B.m / tot * 100) + ' %']); Object.entries(S1.dis).filter(([, d]) => d.b === b.k).sort((x, z) => z[1].m - x[1].m).forEach(([nm, d]) => rows.push(['   ' + nm + (d.r && tbScale(nm) ? ' · ' + d.r + (tbScale(nm) === 'u' ? ' Routen' : ' Boulder') : ''), d.n + '×', tbH(d.m) + ' h', Math.round(d.m / tot * 100) + ' %'])); });
+      table(['Bereich / Disziplin', 'Einheiten', 'Stunden', 'Anteil'], rows, [CW - 78, 26, 26, 26], ['', 'r', 'r', 'r']);
+      // Schwächen
+      const ftot = Object.values(S1.fkMin).reduce((x, z) => x + z, 0);
+      if (ftot && p.ratings) { h3('Trainierst du deine Schwächen?'); table(['Leistungsfaktor', 'Selbsteinschätzung', 'Trainingszeit', 'Anteil'], RATINGS.map(([k, l]) => [l, String(+p.ratings[k] || '–') + (+p.ratings[k] <= 2 && +p.ratings[k] ? ' (Schwäche)' : +p.ratings[k] >= 4 ? ' (Stärke)' : ''), tbH(S1.fkMin[k] || 0) + ' h', Math.round((S1.fkMin[k] || 0) / ftot * 100) + ' %']), [CW - 98, 40, 30, 28], ['', '', 'r', 'r']); }
+      // Schwerpunkt & Umgebung
+      const sp = TB_SP.filter(s => S1.sp[s]).map(s => [s, S1.sp[s].m, tbH(S1.sp[s].m) + ' h · ' + S1.sp[s].n + '×']);
+      if (sp.length) { h3('Trainingsschwerpunkt'); barRows(sp, C.ora); }
+      const um = Object.entries(S1.umg).sort((x, z) => z[1].m - x[1].m).map(([u, v]) => [u, v.m, tbH(v.m) + ' h · ' + v.n + '×']);
+      if (um.length) { h3('Umgebung'); barRows(um, C.mint); }
+      // Grade
+      [[S1.gf, FB, 'Boulder nach Fb', 'Fb '], [S1.gu, TB_UI, 'Routen nach UIAA', '']].forEach(([Gm, SC, lab, pre]) => {
+        const idx = SC.map((gg, i) => Gm[gg] ? i : -1).filter(i => i >= 0); if (!idx.length) return;
+        h3(lab); const lo = Math.min(...idx), hi = Math.max(...idx); const rr = []; for (let i = hi; i >= lo; i--) rr.push([pre + SC[i], Gm[SC[i]] || 0, String(Gm[SC[i]] || ''), i === hi ? C.pink : C.pri]);
+        barRows(rr, C.pri);
+      });
+    }
+    // Testwerte
+    const TT = (a.tests || []).filter(t => !t.del && t.d.startsWith(YR + ''));
+    if (TT.length) { h3('Testwerte ' + YR); table(['Test', 'Datum', 'Wert'], TT.sort((x, z) => x.d < z.d ? -1 : 1).map(t => { const d = TB_TESTS.find(x => x[0] === t.k) || [t.k, t.k, '']; return [d[1], tbDE(t.d), tbNum(+t.v) + ' ' + d[2]]; }), [CW - 70, 34, 36], ['', '', 'r']); }
+    // Plansteuerung
+    if (withPlan && a.plan) {
+      const rs = tbRS(a), lg = Object.values(a.log || {}), dn = lg.filter(l => l.status === 'done'), ms = lg.filter(l => l.status === 'missed'), rp = dn.map(l => +l.rpe).filter(Boolean);
+      h3('Plansteuerung'); kv([['Durchgeführt', String(dn.length)], ['Ausgefallen', String(ms.length)], ['Ø RPE', rp.length ? tbNum(rp.reduce((x, z) => x + z, 0) / rp.length) : '–'], ['Gesamtumfang aktuell', Math.round(rs.global * 100) + ' %']]);
+      if (rs.notes.length) { y += 2; rs.notes.slice(-12).forEach(nn => para('• ' + nn.text, { size: 9, after: 0.6 })); }
+    }
+  }
+  // Seitenzahlen
+  const n = doc.getNumberOfPages(); for (let i = 1; i <= n; i++) { doc.setPage(i); font('normal', 7.5, C.muted); doc.text(T('Trainingsbuch · Seite ' + i + ' von ' + n), W / 2, H - 9, { align: 'center' }); }
+  const nm = (p.name || 'Profil').replace(/[^\wäöüÄÖÜß-]+/g, '_');
+  return { blob: doc.output('blob'), name: (kind === 'profile' ? 'Profil_' : kind === 'stats' ? 'Auswertung_' + YR + '_' : 'Profil_Auswertung_' + YR + '_') + nm + '.pdf' };
+}
+async function rpGo(btn) {
+  const kind = (document.querySelector('input[name=rpkind]:checked') || {}).value || 'both';
+  const y = +((document.getElementById('rpyear') || {}).value) || new Date().getFullYear();
+  const withPlan = !!(document.getElementById('rpplan') || {}).checked; const msg = document.getElementById('rpmsg');
+  btn.disabled = true; msg.textContent = 'PDF wird erstellt …';
+  try {
+    await loadJsPDF(); const { blob, name } = rpBuild(kind, y, withPlan);
+    if (caps.downloads) { try { await caps.downloads.save({ filename: name, data: blob }); msg.textContent = 'PDF gespeichert.'; setTimeout(rpClose, 900); } catch (er) { msg.textContent = (er && (er.code === 'declined' || er.code === 'cancelled')) ? 'Speichern abgebrochen.' : 'Speichern nicht möglich.'; } }
+    else {
+      const file = new File([blob], name, { type: 'application/pdf' });
+      if (navigator.canShare && navigator.canShare({ files: [file] }) && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ files: [file], title: name }); msg.textContent = 'PDF geteilt.'; setTimeout(rpClose, 900); btn.disabled = false; return; } catch (e) { if (e && e.name === 'AbortError') { btn.disabled = false; msg.textContent = ''; return; } } }
+      if (browserDownload(name, blob)) { msg.textContent = 'PDF wird heruntergeladen.'; setTimeout(rpClose, 1200); } else msg.textContent = 'Download nicht möglich.';
+    }
+  } catch (er) { console.error(er); msg.textContent = 'Die PDF-Funktion konnte nicht geladen werden. Bitte einmal mit Internet öffnen und erneut versuchen.'; }
+  btn.disabled = false;
+}
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-a]'); if (!el) return; const A = el.dataset.a;
+  if (!/^rp/.test(A)) return; e.stopImmediatePropagation();
+  if (A === 'rpdf') rpDialog(el.dataset.k);
+  else if (A === 'rpclose') rpClose();
+  else if (A === 'rpgo') rpGo(el);
+}, true);
 
 /* ---------- Start ---------- */
 try { S.mode = localStorage.getItem('tb-mode') || 'athlet'; } catch (e) { S.mode = 'athlet'; }
