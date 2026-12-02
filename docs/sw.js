@@ -1,5 +1,5 @@
 /* Trainingsbuch – Service Worker: App offline verfügbar machen */
-const VERSION = '2026.12.01-1431';
+const VERSION = '2026.12.02-0700';
 const CACHE = 'trainingsbuch-' + VERSION;
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon.png'];
 const RUNTIME = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdnjs.cloudflare.com'];
